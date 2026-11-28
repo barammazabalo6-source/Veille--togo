@@ -1,65 +1,71 @@
 {
-  "date": "27/11/2026 15:58:26",
+  "date": "28/11/2026 14:55:16",
   "articles": [
     {
-      "titre": "L'Église catholique du Togo alerte sur la disparition d'un prêtre à Kara",
-      "resume": "Le père Éric Ébélaki, vicaire connu pour ses homélies, n'a plus donné signe de vie depuis le 24 novembre",
-      "lien": "https://fr.qz.com/pretre-disparu-kara-togo-eglise-catholique-alerte-112726",
+      "titre": "Port de Lomé : LCT termine le renforcement de son quai pour 13 milliards FCFA",
+      "resume": "Lomé Container Terminal a achevé un chantier de 13 milliards FCFA pour accueillir les plus grands porte-conteneurs. 46 milliards FCFA d'équipements sont annoncés pour 2027. L’article Port de Lomé : LCT termine le renforcement de son quai pour 13 milliards FCFA est apparu en premier sur 24 Heure Info | Actualité au Togo et dans le monde.",
+      "lien": "https://24heureinfo.com/economie/port-de-lome-lct-renforcement-quai-13-milliards-fcfa/",
+      "categorie": "Port de Lomé"
+    },
+    {
+      "titre": "Algérie/Blessures des Verts : La paranoïa de masse",
+      "resume": "Lors du dernier rassemblement de l’équipe nationale, le sélectionneur Brahim Hamdani a dû, dès le début et en cours du stage, composer sans pas mal de joueurs convoqués. En tout, il y a eu, en raison de divers pépins physiques, 7 défections de la liste finale établie pour la date FIFA de novembre. Beaucoup de […] L’article Algérie/Blessures des Verts : La paranoïa de masse est apparu en premier sur La Gazette du Fennec.",
+      "lien": "https://lagazettedufennec.com/algerie-blessures-des-verts-la-paranoia-de-masse/",
+      "categorie": "sports"
+    },
+    {
+      "titre": "Afrique de l'Ouest: Six pays de la sous-région font front commun contre la corruption",
+      "resume": "[Togonews] L'argent détourné ne connaît pas de frontières, la riposte non plus. Le Togo, le Bénin, la Côte d'Ivoire, la Guinée, le Nigeria et le Ghana sont réunis à Lomé pour mieux traquer ensemble la corruption et la criminalité financière.",
+      "lien": "https://fr.allafrica.com/stories/202611270705.html",
       "categorie": "top"
     },
     {
-      "titre": "Togo: l'Église catholique alerte sur la disparition d'un prêtre dans le nord du pays",
-      "resume": "La Conférence des évêques du Togo alerte sur la disparition d'un prêtre, le père Éric Ébélaki, vicaire à la paroisse du Bon-Pasteur de Tchaloudé, dans la ville de Kara, dans le nord du pays. L'homme d'Église, connu dans la région pour ses prêches incisifs, n'a plus donné signe de vie depuis le 24 novembre. L'Église catholique au Togo dit craindre pour sa vie.",
-      "lien": "https://www.rfi.fr/fr/afrique/20261127-togo-l-%C3%A9glise-catholique-alerte-sur-la-disparition-d-un-pr%C3%AAtre-dans-le-nord-du-pays",
-      "categorie": "crime"
-    },
-    {
-      "titre": "Concours international mon innovation pédagogique en 120 secondes : le Pr Abdourahmane Mané remporte le 1er prix",
-      "resume": "Le Sénégal vient encore de se distinguer en Afrique. En effet, l’association sénégalaise des professeurs de français, à travers Abdourahmane Mané, professeur de français au lycée Ahoune Sané de Bignona, remporte le 1ᵉʳ prix de la finale du concours international « Mon innovation pédagogique en 120 secondes ». Une initiative qui vise à partager et valoriser des pratiques pédagogiques novatrices contribuant à l'amélioration des apprentissages.",
-      "lien": "https://lesoleil.sn/actualites/education/concours-international-mon-innovation-pedagogique-en-120-secondes-le-pr-abdourahmane-mane-remporte-le-1er-prix/",
+      "titre": "Togo: Laurent Polonceaux a pris ses fonctions",
+      "resume": "[Togonews] Le nouvel ambassadeur de France au Togo, Laurent Polonceaux, a présenté jeudi ses lettres de créance au président de la République, Jean-Lucien Savi de Tové.",
+      "lien": "https://fr.allafrica.com/stories/202611270706.html",
       "categorie": "top"
     },
     {
-      "titre": "Togo: L'aide européenne tient bon au Bénin et au pays",
-      "resume": "[Togonews] Lors d'une réunion des hauts fonctionnaires de l'Union européenne consacrée à la situation humanitaire au Sahel et dans le bassin du lac Tchad, la commissaire à l'égalité, à la préparation et à la gestion des crises, Hadja Lahbib, a confirmé que, dans le cadre du paquet de financement humanitaire annoncé lors de la dernière Assemblée générale des Nations unies, l'UE avait mobilisé 39,5",
-      "lien": "https://fr.allafrica.com/stories/202611260715.html",
-      "categorie": "top"
+      "titre": "Pour succéder à Hemdani : La FAF aurait discuté avec Lopetegui",
+      "resume": "Alors que Brahim Hemdani est officiellement toujours en place à la tête de la sélection, la Fédération algérienne de football a déjà commencé à parler avec de nouveaux entraineurs. On ne sait pas exactement ce qui s’est dit entre Walid Sadi et le staff technique de l’équipe A, après la réunion qui a eu lieu […]",
+      "lien": "https://www.lejourdalgerie.com/pour-succeder-a-hemdani-la-faf-aurait-discute-avec-lopetegui/",
+      "categorie": "sports"
     },
     {
-      "titre": "Côte d’Ivoire-AIP/ Le ministre Bruno Koné prend la présidence conseil international consultatif du cajou",
-      "resume": "Abidjan, 26 nov 2026 (AIP) – Le ministre de l’Agriculture, du Développement rural et des Productions vivrières, Bruno Nabagné Koné, a officiellement pris, mercredi 25 novembre 2026 à Abidjan, la présidence du Conseil international consultatif du cajou (CICC) pour la période 2026-2027, avec pour ambition de placer la prospérité des producteurs au cœur de son [...] The post Côte d’Ivoire-AIP/ Le ministre Bruno Koné prend la présidence conseil international consultatif du cajou first appeared on AIP - Agence Ivoirienne de Presse.",
-      "lien": "https://www.aip.ci/cote-divoire-aip-le-ministre-bruno-kone-prend-la-presidence-conseil-international-consultatif-du-cajou/",
+      "titre": "Sahel : Des experts alertent sur la situation \"préoccupante\" du pastoralisme",
+      "resume": "AGENCE ANADOLU - Le Comité inter-Etats de lutte contre la sécheresse au Sahel (CILSS) a alerté, jeudi, sur la situation jugée préoccupante du...",
+      "lien": "http://www.cridem.org/C_Info.php?article=798895",
       "categorie": "world"
     },
     {
-      "titre": "Cheikh Diba, MEFP : « Le potentiel des soukouks ne saurait se cantonner au financement des besoins des États »",
-      "resume": "Le ministre de l’Économie, des Finances et du Plan, Cheikh Diba, formule le vœu que le marché des soukouks s’ouvre enfin au secteur privé et cesse d’être l’apanage du financement des États. « Le potentiel des soukouks ne doit pas se limiter au financement des besoins des États », a-t-il martelé....",
-      "lien": "https://www.dakarposte.com/Cheikh-Diba-MEFP-Le-potentiel-des-soukouks-ne-saurait-se-cantonner-au-financement-des-besoins-des-Etats_a88461.html",
+      "titre": "Togo: L'Église catholique alerte sur la disparition d'un prêtre dans le nord du pays",
+      "resume": "[RFI] La Conférence des évêques du Togo alerte sur la disparition d'un prêtre, le père Éric Ébélaki, vicaire à la paroisse du Bon-Pasteur de Tchaloudé, dans la ville de Kara, dans le nord du pays. L'homme d'Église, connu dans la région pour ses prêches incisifs, n'a plus donné signe de vie depuis le 24 novembre. L'Église catholique au Togo dit craindre pour sa vie.",
+      "lien": "https://fr.allafrica.com/stories/202611270619.html",
       "categorie": "top"
     },
     {
-      "titre": "Finance islamique : le ministre Cheikh Diba annonce l’avènement d’une nouvelle émission de soukouks souverains au Sénégal",
-      "resume": "Le Sénégal s’apprête à orchestrer une nouvelle émission de soukouks. C’est à Dakar, lors de la séance inaugurale de la toute première édition du Forum international sur la finance islamique — une rencontre placée sous l’égide de la Banque islamique du Sénégal (BIS) — que le ministre d...",
-      "lien": "https://www.dakarposte.com/Finance-islamique-le-ministre-Cheikh-Diba-annonce-l-avenement-d-une-nouvelle-emission-de-soukouks-souverains-au-Senegal_a88460.html",
+      "titre": "Investissement : Le BRMN mobilise les acteurs autour du financement de la mise à niveau des entreprises",
+      "resume": "Lomé, 26 nov. (ATOP)- Le Bureau de restructuration et de mise à niveau (BRMN) du Togo a réuni, le mercredi 25 novembre à Lomé, les acteurs du secteur financier et de l'accompagnement des entreprises autour des mécanismes de financement des plans de mise à niveau, en vue de faciliter l'accès des entreprises togolaises aux ressources nécessaires à leur modernisation et à leur compétitivité.",
+      "lien": "https://atop.tg/investissement-le-brmn-mobilise-les-acteurs-autour-du-financement-de-la-mise-a-niveau-des-entreprises/",
       "categorie": "top"
     },
     {
-      "titre": "Autosuffisance en riz : le Sénégal et 14 pays au cœur d’un plan CEDEAO de 850 millions de dollars",
-      "resume": "La Communauté économique des États de l'Afrique de l'Oues... www.pressafrik.com",
-      "lien": "https://www.pressafrik.com/%E2%80%8BAutosuffisance-en-riz-le-Senegal-et-14-pays-au-coeur-d-un-plan-CEDEAO-de-850-millions-de-dollars_a315153.html",
-      "categorie": "environment"
-    },
-    {
-      "titre": "Côte d’Ivoire-AIP/ 16,8 milliards FCFA pour renforcer la résilience et la cohésion sociale dans les régions frontalières du Nord",
-      "resume": "Abidjan, 26 nov 2026 (AIP) – La Côte d’Ivoire mobilise 16,8 milliards de FCFA supplémentaires pour renforcer la cohésion sociale et la résilience des communautés vivant dans les régions frontalières du Nord, à travers le Projet de Cohésion sociale des régions Nord du Golfe de Guinée (COSO-NORD). Le Conseil des ministres, réuni mercredi 25 novembre [...] The post Côte d’Ivoire-AIP/ 16,8 milliards FCFA pour renforcer la résilience et la cohésion sociale dans les régions frontalières du Nord first appeared on AIP - Agence Ivoirienne de Presse.",
-      "lien": "https://www.aip.ci/cote-divoire-aip-168-milliards-fcfa-pour-renforcer-la-resilience-et-la-cohesion-sociale-dans-les-regions-frontalieres-du-nord/",
-      "categorie": "world"
-    },
-    {
-      "titre": "Performance navigation web en fixe : le Sénégal 3ᵉ au monde avec un score de 75 %",
-      "resume": "Le Sénégal occupe la 3ᵉ place mondiale en matière de performance pour la navigation web en fixe avec un score de performance de 75 %. Selon le classement de la plateforme nPerf rendu public jeudi, il est devancé par le Niger et le Cameroun.",
-      "lien": "https://lesoleil.sn/actualites/technologie/performance-navigation-web-en-fixe-le-senegal-3%E1%B5%89-au-monde-avec-un-score-de-75/",
+      "titre": "Foire International de Lomé : La 21 édition ouverte pour promouvoir les échanges économiques et les investissements",
+      "resume": "Lomé, 27 nov. (ATOP) - Le ministre de l'Economie et de la Veille stratégique, Badanam Patoki a ouvert, le vendredi 27 novembre à Lomé, la 21ème édition de la Foire international de Lomé (FIL), placée sous le thème « Lomé, hub du commerce et des investissements en Afrique ».",
+      "lien": "https://atop.tg/foire-international-de-lome-la-21-edition-ouverte-pour-promouvoir-les-echanges-economiques-et-les-investissements/",
       "categorie": "top"
+    },
+    {
+      "titre": "Bassar : Le gouverneur de la région de la Kara évalue les chantiers et initiatives de développement dans la préfecture",
+      "resume": "Bassar, 27 nov. (ATOP) – Le gouverneur de la région de la Kara, général de brigade Adjitowou Komlan, a effectué, le jeudi 26 novembre, une tournée de travail dans la préfecture de Bassar afin de constater de visu l’état d’avancement des chantiers en cours et d’apprécier les initiatives locales de développement.",
+      "lien": "https://atop.tg/bassar-le-gouverneur-de-la-region-de-la-kara-evalue-les-chantiers-et-initiatives-de-developpement-dans-la-prefecture/",
+      "categorie": "domestic"
+    },
+    {
+      "titre": "La BOAD accorde un prêt de 45 milliards de F CFA au Togo pour la 3è phase du programme PROMAI",
+      "resume": "Lomé, 27 nov. (ATOP) - La Banque ouest africaine de développement (BOAD) et le Togo ont signé, le vendredi 27 novembre à Lomé, un accord de prêt de 45 milliards de F CFA pour le financement partiel de la 3è phase du Programme d'appui à la mécanisation agricole et à l'irrigation (PROMAI).",
+      "lien": "https://atop.tg/la-boad-accorde-un-pret-de-45-milliards-de-f-cfa-au-togo-pour-la-3e-phase-du-programme-promai/",
+      "categorie": "business"
     }
   ]
 }
