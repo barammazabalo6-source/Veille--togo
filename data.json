@@ -1,65 +1,77 @@
 {
-  "date": "02/12/2026 00:55:27",
+  "date": "03/12/2026 06:02:27",
   "articles": [
     {
-      "titre": "Avenir de Hemdani : la FAF annonce les nouvelles",
-      "resume": "Rien ne bougera avant décembre. C’est, en substance, le message délivré par Nadir Bouzenad, secrétaire général de la Fédération algérienne de football, qui a donné […] L’article Avenir de Hemdani : la FAF annonce les nouvelles est apparu en premier sur .",
-      "lien": "https://www.algerie360.com/avenir-de-hemdani-la-faf-annonce-les-nouvelles/",
+      "titre": "Football Togo : l’absence de certains clubs, une décision qui inquiète",
+      "resume": "Le lancement du championnat professionnel togolais ne soulève pas seulement des interrogations sur son calendrier et son organisation. La composition des clubs appelés à participer à cette nouvelle compétition constitue Lire l'article The post Football Togo : l’absence de certains clubs, une décision qui inquiète appeared first on Africa Top Sports.",
+      "lien": "https://africatopsports.com/football/football-togo-labsence-de-certains-clubs-une-decision-qui-inquiete/",
+      "categorie": "Port de Lomé"
+    },
+    {
+      "titre": "Hapag-Lloyd ouvre son bureau à Lomé",
+      "resume": "Hapag-Lloyd inaugure son bureau à Lomé avec une équipe locale. Kokou Edem Tengue y voit un signal de confiance dans l'économie maritime togolaise et dans le Port de Lomé. L’article Hapag-Lloyd ouvre son bureau à Lomé est apparu en premier sur 24 Heure Info | Actualité au Togo et dans le monde.",
+      "lien": "https://24heureinfo.com/economie/hapag-lloyd-bureau-lome-port-autonome-togo/",
+      "categorie": "Port de Lomé"
+    },
+    {
+      "titre": "Le Royaume-Uni sanctionne le concurrent russe de Starlink",
+      "resume": "Le Royaume-Uni devient le premier pays de l’OTAN à sanctionner des entreprises développant Rassvet, le réseau russe de satellites en orbite basse conçu pour concurrencer Starlink. Londres entend freiner le développement d’une infrastructure susceptible de renforcer les communications militaires de Moscou, ses capacités de frappe à longue distance et ses opérations de drones en Ukraine.",
+      "lien": "https://le1.ma/royaume-uni-sanctions-rassvet-concurrent-russe-starlink/",
+      "categorie": "top"
+    },
+    {
+      "titre": "Togo: Ecobank élue meilleure banque de transactions du pays",
+      "resume": "[Togonews] Ecobank Togo a été désignée meilleure banque de transactions du Togo lors des Euromoney Transaction Banking Awards 2026.",
+      "lien": "https://fr.allafrica.com/stories/202612020542.html",
+      "categorie": "top"
+    },
+    {
+      "titre": "Togo: Le pays veut éradiquer le SIDA d'ici 2030",
+      "resume": "[Togonews] Le Togo veut en finir avec le sida d'ici 2030, mais il devra peut-être le faire avec moins d'argent venu de l'étranger.",
+      "lien": "https://fr.allafrica.com/stories/202612020541.html",
+      "categorie": "health"
+    },
+    {
+      "titre": "Togo: Multiplier les productions sans abîmer la terre",
+      "resume": "[Togonews] Produire plus, sans épuiser la terre. C'est l'ambition du Projet d'appui à la transition agroécologique au Togo (PATA-Togo), qui vient d'être lancé.",
+      "lien": "https://fr.allafrica.com/stories/202612020540.html",
+      "categorie": "business"
+    },
+    {
+      "titre": "Manchester United, la descente aux enfers",
+      "resume": "Radio Foot mercredi 2 décembre en direct à 16h10 T.U, (également sur YouTube Live RFI). Rediffusion 21h10 T.U. Au sommaire : Manchester United au plus bas, Luis Enrique épargné par la valse des entraineurs de L1, une affaire qui embarrasse les Étalons.",
+      "lien": "https://www.rfi.fr/fr/podcasts/radio-foot-internationale/20261202-manchester-united-la-descente-aux-enfers",
       "categorie": "sports"
     },
     {
-      "titre": "Togo: Dussey et Prévot veulent donner un nouvel élan à la coopération bilatérale",
-      "resume": "[TÃ©lÃ©gramme228] En visite de travail à Lomé le 28 novembre 2026, le Vice-Premier ministre et ministre belge des Affaires étrangères, Maxime Prévot, a échangé avec les autorités togolaises sur le renforcement des relations bilatérales. Au menu des discussions : coopération économique, investissements, infrastructures, concertations politiques et enjeux de paix et de sécurité régionale.",
-      "lien": "https://fr.allafrica.com/stories/202612010283.html",
-      "categorie": "politics"
+      "titre": "Togo : les évêques exigent la remise « sans délai » du père Éric Ebelaki et dénoncent son enlèvement",
+      "resume": "Togo : les évêques exigent la remise « sans délai » du père Éric Ebelaki et dénoncent son enlèvement L’article Togo : les évêques exigent la remise « sans délai » du père Éric Ebelaki et dénoncent son enlèvement est apparu en premier sur 24 Heure Info | Actualité au Togo et dans le monde.",
+      "lien": "https://24heureinfo.com/societe/togo-les-eveques-exigent-la-remise-sans-delai-du-pere-eric-ebelaki-et-denoncent-son-enlevement/",
+      "categorie": "lifestyle"
     },
     {
-      "titre": "Au Vaudreuil, plus de 150 personnes réunies pour soutenir les projets humanitaires au Togo",
-      "resume": "Plus de 150 personnes se sont réunies au Vaudreuil (Eure) pour soutenir les projets humanitaires menés au Togo par l'association Bella Bellow Forever basée à Vironvay.",
-      "lien": "https://actu.fr/normandie/le-vaudreuil_27528/au-vaudreuil-plus-de-150-personnes-reunies-pour-soutenir-les-projets-humanitaires-au-togo_65122888.html",
+      "titre": "Joueur africain de l’année : le Sénégal peut s’offrir une place de choix dans l’histoire",
+      "resume": "La Confédération africaine de football (CAF) va donner ce mercredi 02 décembre 2026 le nom du vainqueur du trophée de Joueur africain de l’année 2026. En cas de sacre de Pape Gueye ou de Sadio Mané, le Sénégal intégrera un podium historique : celui des pays les plus distingués dans cette catégorie. Le Sénégal a déjà […]",
+      "lien": "https://lesoleil.sn/actualites/sports/joeur-africain-de-lannee-le-senegal-peut-soffrir-une-place-de-choix-dans-lhistoire/",
       "categorie": "top"
     },
     {
-      "titre": "Thiaroye : le Président Diomaye FAYE appelle à faire de la mémoire du massacre un patrimoine africain",
-      "resume": "À l’occasion du 82e anniversaire du massacre de Thiaroye, le président de la République, Bassirou Diomaye Faye, a rappelé que cette tragédie dépasse les frontières sénégalaises. Il a plaidé pour une mémoire partagée entre les peuples africains et appelé à faire de Thiaroye un lieu symbolique d’une Afrique de l’Ouest réconciliée et unie. Le massacre […]",
-      "lien": "https://lesoleil.sn/actualites/thiaroye-le-president-diomaye-faye-appelle-a-faire-de-la-memoire-du-massacre-un-patrimoine-africain/",
+      "titre": "De jeunes entrepreneurs africains misent sur Intelligence Artificielle (l’IA) pour une « innovation augmentée » lors de la Junior Achievement (JA) Africa Company of the Year (COY) 2026, au Cap",
+      "resume": "Chaque année, entre 10 et 12 millions de jeunes Africains arrivent sur le marché du travail, alors que le continent ne crée qu’environ trois millions d’emplois formels. JA Africa (www.JA-Africa.org) y répond en donnant aux jeunes les moyens de devenir des créateurs d’emplois. Du 2 au 4 décembre 2026, des entreprises d’élèves JA venues de 11 pays africains se retrouveront au Cap, en Afrique du Sud, pour la 16e édition de la JA Africa COY, le principal concours de pitch d’Afrique réservé aux lycéens. Le défi est particulièrement aigu dans le pays hôte : selon Statistics South Africa, le chômage des jeunes en Afrique du Sud a atteint 47,4 % au deuxième trimestre 2026, laissant 5,0 millions de personnes âgées de 15 à 34 ans sans emploi. Dans toute la région, le constat est systémique : les systèmes scolaires continuent de préparer les jeunes à des emplois formels que les économies ne peuvent pas offrir, tandis que trop peu d’élèves acquièrent les compétences et l’état d’esprit nécessaires pour créer eux-mêmes des opportunités. La COY est l’aboutissement du JA Company Program, l’expérience d’apprentissage phare de JA Africa en matière d’entrepreneuriat. Les élèves JA, âgés de 14 à 17 ans, créent et dirigent de véritables entreprises. Accompagnés par des enseignants, des bénévoles et des mentors issus du monde professionnel, ils lèvent des fonds, conçoivent des produits, gèrent leurs finances, conquièrent leur clientèle et rendent compte de leurs résultats. Les champions nationaux gagnent ensuite leur place sur la scène continentale, où ils présentent leur projet devant un jury, exposent dans un salon professionnel et se disputent le Grand Prix JA Africa Company of the Year, ainsi que la possibilité de représenter le continent à la compétition mondiale De La Vega. Le thème de cette année, « L’innovation augmentée », place l’intelligence artificielle au cœur d’une réflexion d’actualité : comment les jeunes Africains peuvent-ils s’appuyer sur les technologies émergentes pour renforcer, et non remplacer, la créativité, le jugement et la capacité de résolution de problèmes de l’humain ? Les participants exploreront l’IA responsable comme un outil concret pour repérer des opportunités, tester des idées, mieux comprendre leurs clients, améliorer leur productivité et déployer à grande échelle des solutions adaptées aux réalités locales. Les entreprises d’élèves JA s’affronteront dans six catégories d’innovation : innovation et technologie, intelligence artificielle, technologie financière, médias et création numériques, énergies renouvelables, ainsi qu’économie circulaire et durabilité. Une conférence de presse tenue aujourd’hui a donné le ton de la compétition et examiné comment l’éducation à l’entrepreneuriat peut aider la prochaine génération à recourir à l’IA de manière inclusive, éthique et porteuse de sens. Les champions nationaux représentent l’Eswatini, le Ghana, Maurice, le Nigeria, le Rwanda, l’Afrique du Sud, la Tanzanie, le Togo, l’Ouganda, la Zambie et le Zimbabwe. « L’Afrique ne comblera pas son déficit d’emplois un poste à la fois », a déclaré Akosua Essuman, présidente-directrice générale de JA Africa. « La solution consiste à préparer des millions de jeunes à repérer des opportunités et à les transformer en emplois et en revenus. Les entreprises d’élèves JA qui viennent au Cap montrent ce qui se produit lorsque l’esprit d’entreprise trouve les bonnes plateformes : de jeunes Africains conçoivent des solutions à des problèmes locaux, capables de se déployer à l’échelle du continent. » « Nous sommes ravis de nous associer à JA Africa pour cette édition de la COY. Depuis plusieurs années, nous voyons un groupe diversifié de jeunes leaders relever des défis complexes grâce à leurs compétences en entrepreneuriat et en gestion de projet. Leur capacité à transformer des idées en actions, à collaborer au-delà des points de vue et à élaborer des solutions qui ont un réel impact dans leurs communautés est inspirante. Nous sommes fiers de soutenir des initiatives qui donnent aux jeunes les compétences, la confiance et l’état d’esprit nécessaires pour diriger dès aujourd’hui et façonner un avenir meilleur », a déclaré Tim Swain, chargé des relations avec les partenaires, PMI. « La croissance future de l’Afrique dépendra de la capacité des jeunes à transformer leurs idées en entreprises durables. Par des initiatives comme le concours JA Africa Company of the Year, Absa investit dans l’esprit d’entreprise, les compétences financières et le sens de l’innovation qui permettent aux jeunes de relever des défis concrets et de contribuer à un continent plus inclusif et plus prospère », déclare Setlogane Manchidi, directeur exécutif, Engagement citoyen (Corporate Citizenship), Absa Group. La JA Africa COY 2026 se déroule sur trois jours d’apprentissage, de créativité et de célébration. Le programme s’ouvre le 2 décembre avec une conférence de presse, des séminaires pour les élèves et la cérémonie d’ouverture. Le 3 décembre, les équipes d’élèves prennent la vedette : elles présentent leurs projets, exposent leurs entreprises au salon professionnel et échangent avec des mentors. L’événement s’achève le 4 décembre avec une rencontre des parties prenantes et la cérémonie de remise des prix, qui célèbre les idées, la progression et les réussites des jeunes entrepreneurs africains. À cette occasion, la compétition récompensera l’excellence à tous les niveaux. Le grand vainqueur du prix Company of the Year recevra 3 000 dollars US et la possibilité de représenter l’Afrique à la De La Vega Global Entrepreneurship Competition, tandis que le jury distinguera également les entreprises classées deuxième et troisième. Les partenaires remettront des prix qui reflètent leurs propres domaines d’excellence : le FedEx Global Possibilities Award, le PMIEF Best Application of Project Management Award, l’Absa Innovation Award, le Delta Air Lines Girls LEAD! Award, le Rising Leader Award, le Public Choice Award et le Best Facilitator Award. JA Africa remercie chaleureusement les organisations dont le soutien rend possible la COY 2026. Au niveau partenaire principal (Headline), nous remercions FedEx, la PMI Educational Foundation (PMIEF) et Absa. Nous saluons également Delta Air Lines pour son soutien de niveau Platine, la Fondation Aliko Dangote pour son soutien de niveau Or et Johnson&Johnson pour son soutien de niveau Argent. Nos remerciements vont aussi à Amazon et à Canva pour leur précieux soutien en nature. Ensemble, ces contributions offrent aux jeunes Africains l’occasion d’apprendre, d’innover, de nouer des liens et de donner vie à leurs idées entrepreneuriales sur une scène continentale. Distribué par APO Group pour JA Africa. Contact presse : Ellen Ukpi Directrice, Marketing et Communication, JA Africa info@ja-africa.org JA Africa : JA Africa est l’une des plus grandes organisations d’Afrique œuvrant pour l’autonomisation économique des jeunes et un membre de JA Worldwide, l’une des plus grandes organisations à but non lucratif au service de la jeunesse dans le monde. Grâce à des expériences d’apprentissage concrètes et immersives en matière de préparation au monde du travail, de santé financière et d’éducation à l’entrepreneuriat, JA Africa prépare les jeunes à réussir dans une économie mondialisée. Présente dans 23 pays d’Afrique subsaharienne, JA Africa touche chaque année plus d’un million de jeunes, grâce à des partenariats avec les ministères de l’Éducation et le secteur privé, dans plus de 3 000 établissements scolaires. Pour en savoir plus : www.JA-Africa.org FedEx Corp. : FedEx Corp. (NYSE : FDX) offre aux particuliers et aux entreprises du monde entier un large portefeuille de services de transport, de commerce électronique et de services aux entreprises. Avec un chiffre d’affaires annuel de 89 milliards de dollars, l’entreprise propose des solutions intégrées qui s’appuient sur un réseau mondial flexible, efficace et intelligent. Régulièrement classée parmi les employeurs les plus admirés et les plus dignes de confiance au monde, FedEx incite ses plus de 500 000 collaborateurs à rester concentrés sur la sécurité, sur les normes éthiques et professionnelles les plus exigeantes, ainsi que sur les besoins de leurs clients et de leurs communautés. FedEx s’engage à relier les personnes et les possibilités à travers le monde de manière responsable et avisée, avec pour objectif d’atteindre la neutralité carbone de ses activités d’ici 2040. Pour en savoir plus, rendez-vous sur https://apo-opa.co/4CGlA3e. PMIEF (Project Management Institute Educational Foundation) : Depuis 35 ans, la PMIEF aide les jeunes à s’engager sur la voie de la réussite en intégrant des compétences de gestion de projet à leur quotidien. Son objectif est de nouer des partenariats avec des organisations à but non lucratif qui soutiennent et préparent les jeunes à réussir, en mettant à leur disposition expertise, ressources et bénévoles en gestion de projet pour les aider à concrétiser leurs rêves. https://apo-opa.co/4zUEIHW Delta Air Lines : Delta Air Lines est une grande compagnie aérienne américaine dont le siège est à Atlanta, en Géorgie. Elle exploite neuf hubs, dont l’aéroport international Hartsfield-Jackson d’Atlanta, le plus important. Avec ses filiales régionales regroupées sous la marque Delta Connection, la compagnie assure plus de 5 400 vols par jour et dessert 325 destinations dans 52 pays, sur six continents. Membre fondateur de l’alliance SkyTeam, qui élargit son réseau mondial, Delta est la deuxième plus ancienne compagnie aérienne commerciale encore en activité aux États-Unis. Elle se classe au premier rang mondial des grandes compagnies aériennes en termes de chiffre d’affaires et de valeur de marque, et domine régulièrement les classements de performance du secteur, notamment ceux du Wall Street Journal de 2022 à 2024 et les Readers’ Choice Awards 2024 de Condé Nast Traveler pour les meilleures compagnies aériennes américaines. Delta Air Lines s’engage à donner aux jeunes du monde entier les moyens d’agir, grâce à des programmes d’éducation et de citoyenneté mondiale. Son partenariat de longue date avec JA Africa élargit l’accès des jeunes Africains à l’apprentissage des sciences, des technologies, de l’ingénierie et des mathématiques (STEM), au développement du leadership et à une exposition concrète aux métiers. https://apo-opa.co/4BbUK1s",
+      "lien": "https://www.africa-newsroom.com/press/young-african-entrepreneurs-harness-artificial-intelligence-ai-to-augment-innovation-at-junior-achievement-ja-africa-company-of-the-year-coy-2026-in-cape-town?lang=fr",
+      "categorie": "technology"
+    },
+    {
+      "titre": "Logistique et énergie : Moscou et Lomé étudient un corridor vers l’Afrique de l’Ouest et le Sahel",
+      "resume": "À Lomé, du 29 septembre au 1er octobre 2026, s'est tenue la première réunion de la Commission intergouvernementale russo-togolaise. Au cours de ces travaux, les représentants russes et togolais ont examiné les possibilités de développer...",
+      "lien": "https://fr.sputniknews.africa/20261202/logistique-et-energie--moscou-et-lome-etudient-un-corridor-vers-lafrique-de-louest-et-le-sahel-1091444849.html",
       "categorie": "politics"
     },
     {
-      "titre": "Lutte contre le VIH/Sida : Dominique Ouattara et ONUSIDA renforcent leur engagement en faveur des femmes et des enfants",
-      "resume": "La Première Dame, Madame Dominique Ouattara, a reçu en audience, ce lundi 30 novembre 2026, à ses bureaux à Cocody, […] L’article Lutte contre le VIH/Sida : Dominique Ouattara et ONUSIDA renforcent leur engagement en faveur des femmes et des enfants est apparu en premier sur .",
-      "lien": "https://connectionivoirienne.net/2026/12/01/lutte-contre-le-vih-sida-dominique-ouattara-et-onusida-renforcent-leur-engagement-en-faveur-des-femmes-et-des-enfants/",
-      "categorie": "politics"
-    },
-    {
-      "titre": "Thiaroye 44 : « Vous n’êtes pas oubliés », le vibrant hommage de Diomaye aux tirailleurs",
-      "resume": "À l’occasion de la commémoration du 82e anniversaire du massacre de Thiaroye, ce mardi 1er décembre 2026, le président de la République, Bassirou Diomaye Faye s’inclinant devant la mémoire des soldats africains tués le 1er décembre 1944. « Vous n’êtes pas oubliés », a également réaffirmé la volonté du Sénégal de faire de Thiaroye un […]",
-      "lien": "https://senego.com/thiaroye-44-vous-netes-pas-oublies-le-vibrant-hommage-de-diomaye-aux-tirailleurs_2030182.html",
-      "categorie": "crime"
-    },
-    {
-      "titre": "Compte dormant au Togo : que deviennent les fonds oubliés ?",
-      "resume": "Compte dormant, fonds en déshérence : que désignent ces termes et que prévoit la future Caisse des dépôts et consignations du Togo pour ces fonds ? L’article Compte dormant au Togo : que deviennent les fonds oubliés ? est apparu en premier sur 24 Heure Info | Actualité au Togo et dans le monde.",
-      "lien": "https://24heureinfo.com/economie/compte-dormant-togo-que-deviennent-les-fonds-oublies/",
-      "categorie": "business"
-    },
-    {
-      "titre": "Benin spent a decade digitising government. Now it is turning to AI.",
-      "resume": "Visitors to Cotonou’s Village de l’Innovation could apply for an ID card and leave with it in hand. Francophone Weekly looks at the public digital infrastructure that made it possible, how an insurer uses it to verify vehicle records, and why Zindi wants AI to transcribe spoken Fongbe.",
-      "lien": "https://techcabal.com/2026/12/01/francophone-weekly-by-techcabal-050/",
-      "categorie": "top"
-    },
-    {
-      "titre": "Un poste électrique de 20 MVA inauguré à Djakotomey",
-      "resume": "Mis en service depuis décembre 2025, le poste électrique de Hagoumey, à Djakotomey, a été officiellement inauguré le 27 novembre 2026. D'une capacité de 20 MVA, il vise à améliorer la desserte électrique dans le Couffo et le Mono. Le poste électrique simplifié de Hagoumey a été officiellement inauguré vendredi 27 novembre 2026 par le ministre de l'Énergie, de l'Eau et des Mines, Édouard Dahomé. Déjà en exploitation depuis décembre 2025, cet ouvrage de 20 MVA vient consolider les capacités (…) - Economie / PROPOSÉ À LA LECTURE",
-      "lien": "https://www.24haubenin.bj/?Un-poste-electrique-de-20-MVA-inaugure=",
-      "categorie": "world"
-    },
-    {
-      "titre": "Un poste électrique de 20 MVA inauguré à Djakotomey",
-      "resume": "Mis en service depuis décembre 2025, le poste électrique de Hagoumey, à Djakotomey, a été officiellement inauguré le 27 novembre 2026. D'une capacité de 20 MVA, il vise à améliorer la desserte électrique dans le Couffo et le Mono. Le poste électrique simplifié de Hagoumey a été officiellement inauguré vendredi 27 novembre 2026 par le ministre de l'Énergie, de l'Eau et des Mines, Édouard Dahomé. Déjà en exploitation depuis décembre 2025, cet ouvrage de 20 MVA vient consolider les capacités (…) - Economie / PROPOSÉ À LA LECTURE",
-      "lien": "https://www.24haubenin.info/?Un-poste-electrique-de-20-MVA-inaugure=",
-      "categorie": "business"
+      "titre": "Togo : l’adjudant de Police, escorte du procureur général, retrouvé mort à Djagblé",
+      "resume": "L’adjudant Pgnoupo Lamboni, affecté à l’escorte du procureur général Poyodi, a été retrouvé mort le 2 décembre 2026 à Djagblé. Une enquête est en cours. L’article Togo : l’adjudant de Police, escorte du procureur général, retrouvé mort à Djagblé est apparu en premier sur 24 Heure Info | Actualité au Togo et dans le monde.",
+      "lien": "https://24heureinfo.com/societe/togo-adjudant-pgnoupo-lamboni-retrouve-mort-djagble/",
+      "categorie": "lifestyle"
     }
   ]
 }
