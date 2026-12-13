@@ -1,71 +1,65 @@
 {
-  "date": "12/12/2026 21:26:02",
+  "date": "13/12/2026 20:46:02",
   "articles": [
     {
-      "titre": "Procès Bolloré à Paris : 300 000 euros au cœur du soupçon de corruption autour des concessions portuaires de Faure Gnassingbé",
-      "resume": "C’est une page emblématique des relations troubles entre le grand capital français et les cercles du pouvoir africain qui se joue désormais sous les lambris de la justice parisienne. À l’entame des débats sur le fond dans le retentissant procès pour corruption d’agent public étranger au Togo, le...",
-      "lien": "https://www.dakarposte.com/Proces-Bollore-a-Paris-300-000-euros-au-coeur-du-soupcon-de-corruption-autour-des-concessions-portuaires-de-Faure_a88717.html",
-      "categorie": "Port de Lomé"
+      "titre": "Le fils aîné de François Mitterrand, Jean-Christophe, meurt à 79 ans",
+      "resume": "Il avait été journaliste puis conseiller aux affaires africaines de son père à l'Elysée, avant d'être condamné dans l'affaire de l'Angolagate en",
+      "lien": "https://www.franceinfo.fr/politique/francois-mitterrand/le-fils-aine-de-francois-mitterrand-jean-christophe-meurt-a-79-ans_8327457.html",
+      "categorie": "politics"
     },
     {
-      "titre": "Burkina Faso : la campagne de vaccination animale atteint 76 % contre la peste des petits ruminants dans les Koulsé",
-      "resume": "La campagne animale 2026-2027 affiche 76 % de réalisation contre la peste des petits ruminants dans la région des Koulsé, selon le bilan présenté le 9 décembre. L’article Burkina Faso : la campagne de vaccination animale atteint 76 % contre la peste des petits ruminants dans les Koulsé est apparu en premier sur 24 Heure Info | Actualité au Togo et dans le monde.",
-      "lien": "https://24heureinfo.com/afrique/burkina-faso-campagne-vaccination-animale-76-ppr-koulse-2026/",
-      "categorie": "world"
+      "titre": "Fistule obstétricale : la CEDEAO mobilise ses autorités à Dakar pour accélérer l’éradication d’ici 2030",
+      "resume": "La Communauté économique des États de l’Afrique de l’Oues... www.pressafrik.com",
+      "lien": "https://www.pressafrik.com/%E2%80%8BFistule-obstetricale-la-CEDEAO-mobilise-ses-autorites-a-Dakar-pour-accelerer-l-eradication-d-ici-2030_a315988.html",
+      "categorie": "politics"
     },
     {
-      "titre": "CSU en Afrique : 28 pays réunis à Lomé, la Banque mondiale parmi les partenaires",
-      "resume": "La conférence régionale sur la couverture sanitaire universelle se tient les 11 et 12 décembre à Lomé. Les organisateurs annoncent 691 participants, 28 pays représentés et 69 institutions. L’article CSU en Afrique : 28 pays réunis à Lomé, la Banque mondiale parmi les partenaires est apparu en premier sur 24 Heure Info | Actualité au Togo et dans le monde.",
-      "lien": "https://24heureinfo.com/sante/couverture-sanitaire-universelle-lome-28-pays-afrique-2026/",
+      "titre": "Jean-Christophe Mitterrand, fils aîné de l’ancien président, est décédé à l’âge de 79 ans",
+      "resume": "Ancien conseiller aux affaires africaines à l’Élysée, surnommé « papamadit » et rattrapé par l’affaire de l’Angolagate, il s’est éteint ce samedi 12 décembre 2026 à Paris des suites d’une infection fulgurante, a annoncé son frère Gilbert.",
+      "lien": "https://www.nicematin.com/societe/politique/jean-christophe-mitterrand-fils-aine-de-l-ancien-president-est-decede-a-l-age-de-79-ans-10775543",
+      "categorie": "politics"
+    },
+    {
+      "titre": "Avec François Mitterrand, \"nous nous sommes un peu ratés\" : Jean-Christophe, fils aîné de l'ancien président de la République, est décédé d'une \"infection fulgurante\"",
+      "resume": "Jean-Christophe Mitterrand, fils aîné de l'ancien président François Mitterrand, est décédé samedi à Paris à 79 ans des suites d'une infection fulgurante. Ancien conseiller aux affaires africaines, il avait été...",
+      "lien": "https://www.lindependant.fr/2026/12/13/avec-francois-mitterrand-nous-nous-sommes-un-peu-rates-jean-christophe-fils-aine-de-lancien-president-de-la-republique-est-decede-dune-infection-13701049.php",
+      "categorie": "politics"
+    },
+    {
+      "titre": "Jean-Christophe Mitterrand est mort, le fils aîné de l’ancien président avait été son conseiller à l’Élysée",
+      "resume": "Premier fils de François et Danielle Mitterrand, Jean-Christophe avait 79 ans.",
+      "lien": "https://www.huffingtonpost.fr/politique/article/jean-christophe-mitterrand-est-mort-le-fils-aine-de-l-ancien-president-avait-ete-son-conseiller-a-l-elysee_373529.html",
+      "categorie": "politics"
+    },
+    {
+      "titre": "Fils aîné et ancien conseiller aux affaires africaines de François Mitterrand, Jean-Christophe Mitterrand est mort",
+      "resume": "En poste à l'Élysée auprès de son père président entre 1986 et 1992, il fut ensuite rattrapé par l'affaire des ventes d'armes illégales à l'Angola - connue sous le nom d'Angolagate - dans laquelle il a été condamné à deux ans de prison avec sursis et 375 000 euros d'amende pour « recel d'abus de biens sociaux » en 2009.",
+      "lien": "https://www.rfi.fr/fr/france/20261213-fils-a%C3%AEn%C3%A9-et-ancien-conseiller-aux-affaires-africaines-de-fran%C3%A7ois-mitterrand-jean-christophe-mitterrand-est-mort",
+      "categorie": "politics"
+    },
+    {
+      "titre": "Kozah/Gouvernance administrative locale : 4è session de la CAP Kozah consacrée au bilan des activités",
+      "resume": "Kara, 12 déc. (ATOP) – La quatrième et dernière Conférence administrative préfectorale (CAP) de la préfecture de la Kozah au titre de l’année 2026, consacrée au bilan des activités, s’est ouverte le vendredi 11 décembre à Kara, sous la présidence du préfet de la Kozah, le colonel Bonfo Faré.",
+      "lien": "https://atop.tg/kozah-gouvernance-administrative-locale-4e-session-de-la-cap-kozah-consacree-au-bilan-des-activites/",
+      "categorie": "domestic"
+    },
+    {
+      "titre": "Jean-Christophe Mitterrand, fils aîné de l’ex-président François Mitterrand, est mort à 79 ans",
+      "resume": "Décédé samedi à Paris, Jean-Christophe Mitterrand avait été le conseiller aux affaires africaines de son père lorsque celui-ci était à l’Élysée, avant d’être condamné dans l’affaire de l’Angolagate",
+      "lien": "https://www.20minutes.fr/politique/4269636-20261213-jean-christophe-mitterrand-fils-aine-ex-president-francois-mitterrand-mort-79-ans",
+      "categorie": "politics"
+    },
+    {
+      "titre": "Jean-Christophe Mitterrand, ex-conseiller aux affaires africaines et fils aîné de François Mitterrand, est mort à 79 ans",
+      "resume": "D’abord journaliste, puis figure marquante de la « Françafrique » durant les mandats de son père, avant d’être consultant, Jean-Christophe Mitterrand avait fini par être rattrapé par plusieurs affaires judiciaires dans les années 2000.",
+      "lien": "https://www.lemonde.fr/disparitions/article/2026/12/13/jean-christophe-mitterrand-ex-conseiller-aux-affaires-africaines-et-fils-aine-de-francois-mitterrand-meurt-a-79-ans_6821236_3382.html",
+      "categorie": "politics"
+    },
+    {
+      "titre": "Kozah : la population de la région de la Kara bénéficie des consultations médicales gratuites",
+      "resume": "Kara, 12 déc. (ATOP) – Des consultations médicales foraines gratuites en faveur des populations de la région, notamment les communautés vulnérables ont été organisées les 11 et 12 décembre à Kara.",
+      "lien": "https://atop.tg/kozah-la-population-de-la-region-de-la-kara-beneficie-des-consultations-medicales-gratuites/",
       "categorie": "health"
-    },
-    {
-      "titre": "Charleroi : atteinte d’un cancer incurable, Barbara Romano (51) cède les rênes de Maison Vela à sa belle-fille pour partir aider les enfants du Togo",
-      "resume": "Max part à la rencontre de Belges hors du commun : des esprits audacieux, des créateurs inspirés, des parcours incroyables. Chaque semaine, découvrez une nouvelle success story qui prouve que l’audace et l’innovation se vivent aussi chez nous.",
-      "lien": "https://www.sudinfo.be/id1239356/article/2026-12-12/charleroi-atteinte-dun-cancer-incurable-barbara-romano-51-cede-les-renes-de",
-      "categorie": "lifestyle"
-    },
-    {
-      "titre": "Sénégal : le député Cheikh Bara Ndiaye interpellé par la gendarmerie",
-      "resume": "Le député Cheikh Bara Ndiaye a été interpellé à Colobane après avoir été empêché de quitter le Sénégal. Pastef conteste la mesure et invoque son immunité parlementaire. L’article Sénégal : le député Cheikh Bara Ndiaye interpellé par la gendarmerie est apparu en premier sur 24 Heure Info | Actualité au Togo et dans le monde.",
-      "lien": "https://24heureinfo.com/afrique/senegal-cheikh-bara-ndiaye-interpelle-gendarmerie/",
-      "categorie": "world"
-    },
-    {
-      "titre": "RDC : l’Union européenne soutient la médiation de Faure Gnassingbé",
-      "resume": "À Lomé, Johan Borgstam a salué le rôle de la médiation africaine conduite par Faure Gnassingbé dans la crise à l’Est de la RDC et réaffirmé la volonté de l’Union européenne de poursuivre sa collaboration. L’article RDC : l’Union européenne soutient la médiation de Faure Gnassingbé est apparu en premier sur 24 Heure Info | Actualité au Togo et dans le monde.",
-      "lien": "https://24heureinfo.com/diplomatie/rdc-union-europeenne-soutien-mediation-faure-gnassingbe-decembre-2026/",
-      "categorie": "politics"
-    },
-    {
-      "titre": "ali : L’Office central des stupéfiants saisit 704 appareils à chicha d'une valeur estimée à plus de 20 millions de FCFA à Kalaban-Coura",
-      "resume": "ali : L’Office central des stupéfiants saisit 704 appareils à chicha d'une valeur estimée à plus de 20 millions de FCFA à Kalaban-Coura La répression des",
-      "lien": "https://maliactu.net/ali-loffice-central-des-stupefiants-saisit-704-appareils-a-chicha-dune-valeur-estimee-a-plus-de-20-millions-de-fcfa-a-kalaban-coura/",
-      "categorie": "sports"
-    },
-    {
-      "titre": "PROCÈS DE VINCENT BOLLORÉ : Des millions qui circulent et un patron qui ignore tout !",
-      "resume": "Diriger un empire économique, convoiter des concessions portuaires en Afrique et voir ses filiales engager des centaines de milliers d’euros dans des campagnes électorales sans en connaître les raisons : Vincent Bolloré semble avoir développé une conception assez particulière de la direction d’entreprise. Au troisième jour de son procès à Paris, le milliardaire a rejeté […] L’article PROCÈS DE VINCENT BOLLORÉ : Des millions qui circulent et un patron qui ignore tout ! est apparu en premier sur lecourrier-dalgerie.com.",
-      "lien": "https://lecourrier-dalgerie.com/proces-de-vincent-bollore-des-millions-qui-circulent-et-un-patron-qui-ignore-tout/",
-      "categorie": "business"
-    },
-    {
-      "titre": "Togo, Bénin, Gambie, Rwanda : les quatre pays qui ouvrent l’Afrique",
-      "resume": "Pour la première fois, plus de 30 % des voyages entre pays africains se font sans visa, selon la BAD. Le Togo rejoint le Bénin, la Gambie et le Rwanda en tête d...",
-      "lien": "https://camer.be/actualites/societe/togo-benin-gambie-rwanda-les-quatre-pays-qui-ouvrent-lafrique",
-      "categorie": "politics"
-    },
-    {
-      "titre": "Afrique: Le Togo sera le premier pays à être noté par la nouvelle agence de notation africaine",
-      "resume": "[Daba Finance] Le Togo est en passe de devenir le premier pays à se voir attribuer une notation souveraine par l'Agence africaine de notation (AfCRA), alors que cette institution soutenue par l'Union africaine s'apprête à commencer à évaluer les gouvernements à travers le continent. L'agence a indiqué que les autorités togolaises avaient manifesté leur intérêt pour une notation et qu'elles allaient désigner une équipe chargée",
-      "lien": "https://fr.allafrica.com/stories/202612110746.html",
-      "categorie": "lifestyle"
-    },
-    {
-      "titre": "Guinée: Vincent Bolloré et Alpha Condé convoqués le 22 mars par la justice guinéenne",
-      "resume": "L'homme d'affaires français Vincent Bolloré et l'ex-président guinéen Alpha Condé sont convoqués le 22 mars par la justice guinéenne. Ils sont poursuivis pour « corruption et blanchiment » dans une affaire liée à l'attribution en 2011 du terminal à conteneurs du port de Conakry.",
-      "lien": "https://www.rfi.fr/fr/afrique/20261211-guin%C3%A9e-vincent-bollor%C3%A9-et-alpha-cond%C3%A9-convoqu%C3%A9s-le-22-mars-par-la-justice-guin%C3%A9enne",
-      "categorie": "politics"
     }
   ]
 }
