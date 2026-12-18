@@ -1,6 +1,12 @@
 {
-  "date": "17/12/2026 12:14:09",
+  "date": "18/12/2026 11:52:47",
   "articles": [
+    {
+      "titre": "Togo: Le port de Lomé, porte maritime de l'Afrique de l'Ouest",
+      "resume": "[Togonews] Grâce à sa position sur le golfe de Guinée, le Port autonome de Lomé est bien plus qu'une porte d'entrée pour le commerce extérieur togolais.",
+      "lien": "https://fr.allafrica.com/stories/202612170188.html",
+      "categorie": "Port de Lomé"
+    },
     {
       "titre": "Réquisitoires dans le réquisitoire au procès Bolloré : Quand le tribunal de Paris devient arène pour opposants togolais transis",
       "resume": "Les réquisitoires du parquet de Paris contre le milliardaire breton dans l’affaire de corruption liée à la présidentielle de 2010 et le port à conteneurs de Lomé se sont tombés hier 16 décembre 2026: 4 ans avec sursis et 5 ans d’interdiction de gestion de société pôur Bolloré. Mais il y avait d’autres […]",
@@ -8,57 +14,63 @@
       "categorie": "Port de Lomé"
     },
     {
-      "titre": "Procès Bolloré: quatre ans de prison avec sursis requis contre le milliardaire pour corruption au Togo",
-      "resume": "Le Parquet national financier (PNF) a dressé son réquisitoire au procès pour corruption de l'homme d'affaires breton et de deux de ses ex-collaborateurs devant le tribunal correctionnel de Paris dans l'affaire dite des « ports africains », mercredi 16 décembre : quatre ans de prison avec sursis et cinq ans d'interdiction de gérer ou administrer des sociétés. Afin que les peines aient un « effet impactant », la procureure a réclamé que l'interdiction de gérer demandée contre Vincent Bolloré soit assortie d'une mesure d'exécution provisoire.",
-      "lien": "https://www.rfi.fr/fr/afrique/20261216-proc%C3%A8s-bollor%C3%A9-quatre-ans-de-prison-avec-sursis-requis-contre-le-milliardaire-pour-corruption-au-togo",
-      "categorie": "crime"
-    },
-    {
-      "titre": "Diplomatie : la Guinée et le Togo envisagent l’ouverture d’ambassades à Conakry et à Lomé",
-      "resume": "La Guinée et le Togo envisagent de renforcer leur présence diplomatique par l’ouverture réciproque d’ambassades dans leurs capitales respectives. Cette perspective a été évoquée lors de la visite de travail effectuée à Conakry par le président du Conseil togolais, Faure Essozimna Gnassingbé, à l’invitation de son homologue guinéen, Mamadi Doumbouya. Au cours de leurs échanges, […]",
-      "lien": "https://conakryinfos.com/2026/12/16/diplomatie-la-guinee-et-le-togo-envisagent-louverture-dambassades-a-conakry-et-a-lome/",
-      "categorie": "top"
-    },
-    {
-      "titre": "Le PSG remporte la Coupe intercontinentale 2026",
-      "resume": "Le PSG finit l’année en beauté, avec un nouveau trophée, le cinquième de 2026. Les doubles champions d’Europe parisiens se sont imposés face aux champions d’Afrique ce mercredi 16 décembre, au Qatar. Ils repartent avec la Coupe intercontinentale.",
-      "lien": "https://video.lefigaro.fr/figaro/sports/football/ligue-des-champions/le-psg-remporte-la-coupe-intercontinentale-2026-20261216",
-      "categorie": "sports"
-    },
-    {
-      "titre": "Procès de Vincent Bolloré : quatre ans de prison avec sursis requis pour corruption au Togo",
-      "resume": "Le parquet national financier a requis, mecredi, quatre ans de prison avec sursis contre Vincent Bolloré, l'accusant d'avoir pris en charge des frais de conseils en communication politique fournis au président togolais Faure Gnassingbé en 2010 en échange de concessions portuaires. Les procureurs ont également demandé cinq ans d'interdiction de gérer des affaires.",
-      "lien": "https://www.france24.com/fr/france/20261216-proc%C3%A8s-de-vincent-bollor%C3%A9-quatre-ans-de-prison-avec-sursis-requis-pour-corruption-au-togo",
+      "titre": "Côte d’Ivoire-AIP/ Le SELAB 2026 enregistre 108 milliards FCFA d’intentions d’investissement (MIRAH)",
+      "resume": "Abidjan, 17 déc 2026 (AIP) – La 5e édition du Salon de l’élevage d’Abidjan (SELAB Livestock Show) a généré 17 accords stratégiques et suscité des intentions d’investissement estimées à 108 milliards FCFA dans les filières animales, a annoncé jeudi 17 décembre 2026 à Abidjan, le président du comité scientifique, Dr Komissiri Dagnogo. Il s’exprimait lors [...] The post Côte d’Ivoire-AIP/ Le SELAB 2026 enregistre 108 milliards FCFA d’intentions d’investissement (MIRAH) first appeared on AIP - Agence Ivoirienne de Presse.",
+      "lien": "https://www.aip.ci/cote-divoire-aip-le-selab-2026-enregistre-108-milliards-fcfa-dintentions-dinvestissement-mirah/",
       "categorie": "world"
     },
     {
-      "titre": "Prévention de l’extrémisme violent : Acteurs civils et forces de sécurité formés à Lomé",
-      "resume": "Une formation consacrée à l’engagement des acteurs civils et des forces de sécurité dans la prévention de l’extrémisme violent (CSE-PVE I) a démarré, le 15 décembre 2026, à Lomé. Organisée par le Centre international Kofi Annan de formation au maintien de la paix (KAIPTC), avec l’appui du Royaume d’Espagne et la collaboration du ministère de […]",
-      "lien": "https://togopresse.tg/prevention-de-lextremisme-violent-acteurs-civils-et-forces-de-securite-formes-a-lome/",
-      "categorie": "domestic"
+      "titre": "Procès Bolloré: la défense plaide la relaxe et dénonce une procédure «pour faire tomber» le milliardaire",
+      "resume": "Au dernier jour du procès de Vincent Bolloré à Paris, ses avocats ont plaidé la relaxe jeudi 17 décembre. Ils estiment que le dossier de corruption présumée du président togolais Faure Gnassingbé est vide de preuves. La défense a aussi dénoncé comme « hyperbolique » la peine requise la veille par le parquet.",
+      "lien": "https://www.rfi.fr/fr/france/20261217-proc%C3%A8s-bollor%C3%A9-la-d%C3%A9fense-plaide-la-relaxe-et-d%C3%A9nonce-une-proc%C3%A9dure-pour-faire-tomber-le-milliardaire",
+      "categorie": "crime"
     },
     {
-      "titre": "Africa Visa Openness Index 2026 : le Bénin reprend la tête du classement avec 3 autres pays",
-      "resume": "Le Bénin occupe de nouveau la première place de l’Africa Visa Openness Index, dont la 11e édition a été présentée le 10 décembre 2026 à Abidjan, en Côte d’Ivoire. Avec un score maximal de 1, il est à égalité avec la Gambie, le Rwanda et le Togo. Ces quatre pays sont les seuls du continent ... Lire la suite",
-      "lien": "https://lanouvelletribune.info/2026/12/africa-visa-openness-index-2026-le-benin-reprend-la-tete-du-classement-avec-3-autres-pays/",
-      "categorie": "top"
+      "titre": "Paris. Corruption présumée au Togo : la défense de Vincent Bolloré réclame la relaxe",
+      "resume": "Jugé pour corruption au Togo, le milliardaire a plaidé la relaxe jeudi. Ses avocats dénoncent un dossier « quasi vide ». Décision le 25 mars 2027.",
+      "lien": "https://www.bienpublic.com/faits-divers-justice/2026/12/17/corruption-presumee-au-togo-la-defense-de-vincent-bollore-reclame-la-relaxe",
+      "categorie": "crime"
     },
     {
-      "titre": "Corruption au Togo: prison avec sursis requise contre Bolloré",
-      "resume": "À son procès pour corruption au Togo, le parquet national financier (PNF) a requis mercredi quatre ans de prison avec sursis contre Vincent Bolloré, ainsi que cinq ans d'interdiction de gérer. De quoi laisser planer la menace d'une éviction du milliardaire français de la tête de son empire.",
-      "lien": "https://www.bluewin.ch/fr/infos/monde/corruption-au-togo-prison-avec-sursis-requise-contre-bollor-li.3714294",
-      "categorie": "domestic"
+      "titre": "Paris. Corruption présumée au Togo : la défense de Vincent Bolloré réclame la relaxe",
+      "resume": "Jugé pour corruption au Togo, le milliardaire a plaidé la relaxe jeudi. Ses avocats dénoncent un dossier « quasi vide ». Décision le 25 mars 2027.",
+      "lien": "https://www.dna.fr/faits-divers-justice/2026/12/17/corruption-presumee-au-togo-la-defense-de-vincent-bollore-reclame-la-relaxe",
+      "categorie": "crime"
     },
     {
-      "titre": "Sécurité sanitaire des aliments dans l’espace CEDEAO : Les experts harmonisent les procédures d’inspection et de contrôle à Lomé",
-      "resume": "Une réunion régionale consacrée à la validation du Guide harmonisé d’inspection sanitaire et de prise de décision basée sur le risque, se tient, depuis le 16 décembre 2026, à Lomé. Organisée à l’initiative de la Communauté Economique des Etats de l’Afrique de l’Ouest (CEDEAO), à travers son Agence régionale pour l’agriculture et l’alimentation (ARAA), cette […]",
-      "lien": "https://togopresse.tg/securite-sanitaire-des-aliments-dans-lespace-cedeao-les-experts-harmonisent-les-procedures-dinspection-et-de-controle-a-lome/",
-      "categorie": "domestic"
+      "titre": "Paris. Corruption présumée au Togo : la défense de Vincent Bolloré réclame la relaxe",
+      "resume": "Jugé pour corruption au Togo, le milliardaire a plaidé la relaxe jeudi. Ses avocats dénoncent un dossier « quasi vide ». Décision le 25 mars 2027.",
+      "lien": "https://www.leprogres.fr/faits-divers-justice/2026/12/17/corruption-presumee-au-togo-la-defense-de-vincent-bollore-reclame-la-relaxe",
+      "categorie": "crime"
     },
     {
-      "titre": "Quatre ans de prison avec sursis requis contre Vincent Bolloré pour \"pacte de corruption complet\" avec un ancien président togolais",
-      "resume": "Le milliardaire français Vincent Bolloré est accusé d'avoir fait prendre en charge à l'une de ses filiales 300.000 euros de frais de conseil en communication à Faure Gnassingbé, lors de sa campagne présidentielle de 2010, en l'échange de contrats sur le port de Lomé.",
-      "lien": "https://www.bfmtv.com/police-justice/quatre-ans-de-prison-avec-sursis-requis-contre-vincent-bollore-pour-pacte-de-corruption-complet-avec-un-ancien-president-togolais_AD-202612160840.html",
+      "titre": "Paris. Corruption présumée au Togo : la défense de Vincent Bolloré réclame la relaxe",
+      "resume": "Jugé pour corruption au Togo, le milliardaire a plaidé la relaxe jeudi. Ses avocats dénoncent un dossier « quasi vide ». Décision le 25 mars 2027.",
+      "lien": "https://www.republicain-lorrain.fr/faits-divers-justice/2026/12/17/corruption-presumee-au-togo-la-defense-de-vincent-bollore-reclame-la-relaxe",
+      "categorie": "food"
+    },
+    {
+      "titre": "Paris. Corruption présumée au Togo : la défense de Vincent Bolloré réclame la relaxe",
+      "resume": "Jugé pour corruption au Togo, le milliardaire a plaidé la relaxe jeudi. Ses avocats dénoncent un dossier « quasi vide ». Décision le 25 mars 2027.",
+      "lien": "https://www.ledauphine.com/faits-divers-justice/2026/12/17/corruption-presumee-au-togo-la-defense-de-vincent-bollore-reclame-la-relaxe",
+      "categorie": "crime"
+    },
+    {
+      "titre": "Paris. Corruption présumée au Togo : la défense de Vincent Bolloré réclame la relaxe",
+      "resume": "Jugé pour corruption au Togo, le milliardaire a plaidé la relaxe jeudi. Ses avocats dénoncent un dossier « quasi vide ». Décision le 25 mars 2027.",
+      "lien": "https://www.lejsl.com/faits-divers-justice/2026/12/17/corruption-presumee-au-togo-la-defense-de-vincent-bollore-reclame-la-relaxe",
+      "categorie": "crime"
+    },
+    {
+      "titre": "Paris. Corruption présumée au Togo : la défense de Vincent Bolloré réclame la relaxe",
+      "resume": "Jugé pour corruption au Togo, le milliardaire a plaidé la relaxe jeudi. Ses avocats dénoncent un dossier « quasi vide ». Décision le 25 mars 2027.",
+      "lien": "https://www.estrepublicain.fr/faits-divers-justice/2026/12/17/corruption-presumee-au-togo-la-defense-de-vincent-bollore-reclame-la-relaxe",
+      "categorie": "crime"
+    },
+    {
+      "titre": "Paris. Corruption présumée au Togo : la défense de Vincent Bolloré réclame la relaxe",
+      "resume": "Jugé pour corruption au Togo, le milliardaire a plaidé la relaxe jeudi. Ses avocats dénoncent un dossier « quasi vide ». Décision le 25 mars 2027.",
+      "lien": "https://www.vosgesmatin.fr/faits-divers-justice/2026/12/17/corruption-presumee-au-togo-la-defense-de-vincent-bollore-reclame-la-relaxe",
       "categorie": "crime"
     }
   ]
