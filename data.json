@@ -1,65 +1,65 @@
 {
-  "date": "21/12/2026 13:59:35",
+  "date": "22/12/2026 13:20:19",
   "articles": [
     {
+      "titre": "Fêtes de fin d’année au Togo : bien manger sans tomber malade",
+      "resume": "Fufu, sauces, poulet grillé, poisson braisé : les fêtes se vivent à table. La chaleur et les grandes quantités préparées à l’avance favorisent aussi les intoxications alimentaires. Quelques réflexes réduisent le risque, sans priver personne. Les plats à privilégier Les plats cuits et servis chauds : riz, pâte, ablo, akoumé, ignames, sauces bien bouillies. Les … L’article Fêtes de fin d’année au Togo : bien manger sans tomber malade est apparu en premier sur 24 Heure Info.",
+      "lien": "https://24heureinfo.com/sante/fetes-de-fin-dannee-au-togo-bien-manger-sans-tomber-malade/",
+      "categorie": "health"
+    },
+    {
+      "titre": "Produits « Made in Burkina Faso »: ces amazones de la transformation locale",
+      "resume": "De l’attiéké aux pâtes alimentaires, du karité aux cosmétiques, du sorgho au dolo embouteillé, des femmes burkinabè font de la transformation des ressources nationales, un levier de création de richesses et d’emplois. Parties de modestes initiatives, elles ont bâti des entreprises qui valorisent les savoir-faire locaux et contribuent à l’autonomisation économique de nombreuses familles. Mais […]",
+      "lien": "https://www.sidwaya.info/2026/12/21/produits-made-in-burkina-faso-ces-amazones-de-la-transformation-locale/",
+      "categorie": "food"
+    },
+    {
+      "titre": "Affaire Bolloré au Togo : L'ANC appelle à manifester ce 13 janvier pour obliger Gnassingbé à s'expliquer",
+      "resume": "Après la France, l’affaire de corruption présumée impliquant le milliardaire français Vincent Bolloré passe entre des mains politiques au Togo. Le chef de l’Alliance nationale pour le changement (ANC) exige des explications du président Faure Gnassingbé sur son rôle présumé dans ce dossier. Selon Jean-Pierre Fabre (principal rival en 2010), le Président du Conseil Togolais doit des explications au peuple sur les mystères qu'entourent la présidentielle de 2010.",
+      "lien": "https://www.linfodrome.com/international/129080-affaire-bollore-au-togo-l-anc-appelle-a-manifester-ce-13-janvier-pour-obliger-gnassingbe-a-s-expliquer",
+      "categorie": "top"
+    },
+    {
+      "titre": "CHAMPIONS NATIONAUX : LE GÉNIE SÉNÉGALAIS À L’ASSAUT DE L’AFRIQUE !",
+      "resume": "CONTRIBUTION – Des entreprises sénégalaises exportent leur expertise, réalisent des infrastructures structurantes et s’imposent sur des marchés extérieurs. Pourtant, leur parcours au Sénégal reste parfois marqué par des controverses, des tensions concurrentielles et des contraintes financières...",
+      "lien": "https://www.dakarposte.com/CHAMPIONS-NATIONAUX-LE-GENIE-SENEGALAIS-A-L-ASSAUT-DE-L-AFRIQUE-_a88847.html",
+      "categorie": "business"
+    },
+    {
+      "titre": "ONIT : Un premier Conseil national de neuf membre élu",
+      "resume": "L’Ordre National des Ingénieurs du Togo (ONIT) a tenu, samedi 19 décembre 2026, à l’hôtel 2 Février, son assemblée générale extraordinaire à l’issue de laquelle a été élu le premier Conseil national de direction. Composé de 9 membres, ce conseil est dirigé par M. Abassah Komlan pour un mandat de trois ans, renouvelable une fois. […]",
+      "lien": "https://togopresse.tg/onit-un-premier-conseil-national-de-neuf-membre-elu/",
+      "categorie": "domestic"
+    },
+    {
       "titre": "Visite de travail du Président Félix Tshisekedi à Lomé",
-      "resume": "Lomé, 20 déc. (ATOP)- Le Président du Conseil, Faure Essozimna Gnassingbé, a reçu ce dimanche 20 décembre 2026 à Lomé le Président de la République démocratique du Congo (RDC), Félix Antoine Tshisekedi Tshilombo, en visite de travail au Togo.",
-      "lien": "https://atop.tg/visite-de-travail-du-president-felix-tshisekedi-a-lome/",
+      "resume": "Le Président du Conseil, Faure Essozimna Gnassingbé, a reçu le dimanche 20 décembre 2026 à Lomé le Président de la République Démocratique du Congo (RDC), Félix Antoine Tshisekedi Tshilombo, en visite de travail au Togo. Le PC Faure Gnassingbé prend congés de hôte. Cette rencontre s’inscrit dans le cadre du renforcement des relations de coopération […]",
+      "lien": "https://togopresse.tg/visite-de-travail-du-president-felix-tshisekedi-a-lome/",
+      "categorie": "domestic"
+    },
+    {
+      "titre": "Bilan sécuritaire de l’année 2026 : Plus de 500 000 activités menées sur l’ensemble du territoire national",
+      "resume": "Le ministère de la Sécurité a présenté, le 17 décembre 2026, à la Brigade Motorisée de Lomé, le bilan sécuritaire de l’année 2026, marqué par plus de 500 000 activités menées sur l’ensemble du territoire national. Présidée par le ministre de la Sécurité, le colonel Calixte Batossie Madjoulba, la cérémonie a été couplée de la […]",
+      "lien": "https://togopresse.tg/bilan-securitaire-de-lannee-2026-plus-de-500-000-activites-menees-sur-lensemble-du-territoire-national/",
+      "categorie": "domestic"
+    },
+    {
+      "titre": "RDC : alors que le FRN poursuit ses offensives vers Uvira, l’ONU ouvre la voie à une présence de la MONUSCO au Sud-Kivu, Tshisekedi intensifie ses contacts sur fond d’impasse diplomatique",
+      "resume": "RDC : alors que le FRN poursuit ses offensives vers Uvira, l’ONU ouvre la voie à une présence de la MONUSCO au Sud-Kivu, Tshisekedi intensifie ses contacts sur fond d’impasse diplomatique Image media Patient lun 21/12/2026 - 19:06 Politique Alors que dans l’Est de la RDC, la situation sécuritaire et humanitaire continue de se détériorer que les initiatives diplomatiques sont au point mort et que les offensives de la rébellion de l’AFC/M23 En savoir plus sur RDC : alors que le FRN poursuit ses offensives vers Uvira, l’ONU ouvre la voie à une présence de la MONUSCO au Sud-Kivu, Tshisekedi intensifie ses contacts sur fond d’impasse diplomatique",
+      "lien": "https://actualite.cd/2026/12/21/rdc-alors-que-le-frn-poursuit-ses-offensives-vers-uvira-lonu-ouvre-la-voie-une-presence",
       "categorie": "top"
     },
     {
-      "titre": "Lomé : Tshisekedi et Gnassingbé tablent sur la paix et la coopération bilatérale",
-      "resume": "Au lendemain d’une visite officielle au Tchad, le président congolais Félix Tshisekedi a conféré dimanche, avec Faure Essozimna Gnassingbé, président du Conseil du Togo et médiateur de l’Union africaine (UA) pour la résolution de la crise dans l’Est de la RDC et dans la région des Grands Lacs, à Lomé. La présidence togolaise rapporte que la rencontre s’inscrit dans le cadre du renforcement des relations de coopération entre les deux pays, ainsi que des consultations régulières entre les deux dirigeants. Au cours de ce tête-à-tête, Tshisekedi et Gnassingbé ont passé en revue les questions d’intérêt national et international. À l’occasion, les deux dirigeants ont réaffirmé leur volonté commune de consolider la coopération bilatérale dans plusieurs domaines d’intérêt commun. Parallèlement, ils ont passé au peigne fin les questions de paix, de sécurité et de stabilité en Afrique, en particulier dans la région des Grands Lacs. D’après la même source, Félix Tshisekedi a salué les efforts de médiation de Faure Essozimna Gnassingbé dans la résolution durable de la crise dans l’Est de la RDC. Faure Essozimna Gnassingbé a été désigné médiateur",
-      "lien": "https://www.mediacongo.net/article-actualite-170861_lome_tshisekedi_et_gnassingbe_tablent_sur_la_paix_et_la_cooperation_bilaterale.html",
-      "categorie": "top"
-    },
-    {
-      "titre": "Tône: Cinq forages équipés de châteaux d’eau solaires inaugurés",
-      "resume": "Dapaong, 20 déc. (ATOP) – Cinq forages équipés de châteaux d’eau solaires et dotés de 25 bornes fontaines ont été inaugurés les 18 et 19 décembre dans plusieurs localités de la préfecture de Tône.",
-      "lien": "https://atop.tg/tone-cinq-forages-equipes-de-chateaux-deau-solaires-inaugures/",
-      "categorie": "domestic"
-    },
-    {
-      "titre": "Tône: 340 kits alimentaires distribués aux réfugiés et ménages vulnérables à Yembouate",
-      "resume": "Dapaong, 20 déc. (ATOP) – Trois cent quarante (340) kits alimentaires ont été distribués aux réfugiés, aux personnes déplacées et aux familles d’accueil, le dimanche 20 décembre à Yembouate, dans le canton de Sanfatoute (commune Tône 4).",
-      "lien": "https://atop.tg/tone-340-kits-alimentaires-distribues-aux-refugies-et-menages-vulnerables-a-yembouate/",
-      "categorie": "domestic"
-    },
-    {
-      "titre": "Fête traditionnelle : Ewemoza célèbre le riz local dans un esprit de joie et de fraternité à Kponviè",
-      "resume": "Kponviè, 20 déc. (ATOP) – Les festivités marquant la 17e édition de la fête traditionnelle « Ewemoza », ou fête du riz local des peuples Ewé de Kpélé et d’Akata, ont connu leur apothéose, le samedi 19 décembre à Kponviè, dans la commune de Kpélé 2.",
-      "lien": "https://atop.tg/kpele-ewemoza-celebre-le-riz-local-dans-un-esprit-de-joie-et-de-fraternite-a-kponvie/",
-      "categorie": "domestic"
-    },
-    {
-      "titre": "Agou : le CDEJ Bethel célèbre ses dix ans d’existence",
-      "resume": "Agou-Gadzepé, 20 déc. (ATOP)- Un culte d’action de grâce a marqué, le samedi 19 décembre, les dix ans d’existence du Centre de développement des enfants et des jeunes (CDEJ) Bethel de la paroisse de l’Église évangélique presbytérienne du Togo (EEPT) d’Agou Nyogbo-Sud.",
-      "lien": "https://atop.tg/agou-le-cdej-bethel-celebre-ses-dix-ans-dexistence/",
-      "categorie": "domestic"
-    },
-    {
-      "titre": "Tchaoudjo : Trois chefs village du canton de Tchalo confirmés dans leurs fonctions",
-      "resume": "Sokodé, 20 déc. (ATOP) - Les chefs des villages de Botcholiyo, Elaba Kelem, de Labidè, Laba Sodouwa et d’Adjorogo, Kelaka Kpatcha, dans le canton de Tchalo, (commune Tchaoudjo 1), ont reçu, le samedi 19 décembre, les arrêtés confirmant leur désignation par voie coutumière.",
-      "lien": "https://atop.tg/tchaoudjo-trois-chefs-village-du-canton-de-tchalo-confirmes-dans-leurs-fonctions/",
-      "categorie": "domestic"
-    },
-    {
-      "titre": "Kozah : Une foire à Kara Tomdè pour valoriser les semences locales",
-      "resume": "Kara, 20 déc. (ATOP) – Une foire d’exposition et de valorisation des semences locales et de promotion agroécologique, couplée de la 3ème édition des journées professionnelles des produits locaux et de technologie dans les filières riz, maïs, volailles, maraichage, s’est tenue du 18 au 20 décembre à Kara Tomdè.",
-      "lien": "https://atop.tg/kozah-une-foire-a-kara-tomde-pour-valoriser-les-semences-locales/",
-      "categorie": "domestic"
-    },
-    {
-      "titre": "OSRAO : la Guinée élue à la vice-présidence, un signal fort pour la sécurité routière ouest-africaine",
-      "resume": "Portée par le travail de l’AGUISER, la République de Guinée occupe désormais la première place parmi les vice-présidences de l’Organisation pour la Sécurité Routière en Afrique de l’Ouest. Une reconnaissance régionale, mais aussi un engagement à tenir sur le terrain. À l’issue du scrutin organisé le 16 décembre 2026 à Abuja (Nigéria) et officialisé par […]",
-      "lien": "https://guineenews.org/2026/12/20/osrao-la-guinee-elue-a-la-vice-presidence-un-signal-fort-pour-la-securite-routiere-ouest-africaine/",
-      "categorie": "lifestyle"
-    },
-    {
-      "titre": "Togo – Ligue 1 Pro : l’Étoile Filante lance la saison 2026-27 avec une grande victoire contre Entente II",
-      "resume": "L'Étoile Filante de Lomé a parfaitement lancé la saison 2026-2027 de la Ligue 1 Pro togolaise en s'adjugeant le derby de la capitale face à l'Entente II sur le score sans appel de 3-0.",
-      "lien": "https://africatopsports.com/football/togo-ligue-1-pro-letoile-filante-lance-la-saison-2026-27-avec-une-grande-victoire-contre-entente-ii/",
+      "titre": "Ligue 1 professionnelle : l’Étoile Filante lance l’ère pro par un 3-0",
+      "resume": "L’Étoile Filante a battu l’Entente II (3-0) lors du match inaugural de la Ligue 1 professionnelle togolaise. La saison pilote ouvre aussi un vaste chantier économique et organisationnel pour les douze clubs. L’article Ligue 1 professionnelle : l’Étoile Filante lance l’ère pro par un 3-0 est apparu en premier sur 24 Heure Info.",
+      "lien": "https://24heureinfo.com/sport/ligue-1-professionnelle-etoile-filante-entente-2-3-0/",
       "categorie": "sports"
+    },
+    {
+      "titre": "L’étape de l’Avé 2 clos la campagne de dissémination du rapport 2023 de l’ITIE",
+      "resume": "Kevé, 21 déc. (ATOP) – La campagne nationale de dissémination du rapport 2023 de l’Initiative pour la transparence dans les industries extractives (ITIE) démarrée le 2 décembre 2025 à Kara, a pris fin le 16 décembre dernier à Badja dans la commune Avé 2.",
+      "lien": "https://atop.tg/letape-de-lave-2-clos-la-campagne-de-dissemination-du-rapport-2023-de-litie/",
+      "categorie": "domestic"
     }
   ]
 }
