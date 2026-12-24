@@ -1,71 +1,89 @@
 {
-  "date": "23/12/2026 12:58:33",
+  "date": "24/12/2026 13:04:52",
   "articles": [
     {
-      "titre": "Procès Bolloré: l'opposant togolais Jean-Pierre Fabre demande des comptes à Faure Gnassingbé",
-      "resume": "Alors que le procès de Vincent Bolloré s'est achevé à Paris, l'opposant togolais Jean-Pierre Fabre demande des comptes sur l'impact de cette affaire sur la vie politique togolaise. L'homme d'affaires français est accusé d'avoir corrompu, il y a 15 ans, le président Faure Gnassingbé, notamment en sous-facturant des prestations de communication en sa faveur lors de la présidentielle de 2010, en contrepartie de la concession du port autonome de Lomé.",
-      "lien": "https://www.rfi.fr/fr/afrique/20261222-proc%C3%A8s-bollor%C3%A9-l-opposant-togolais-jean-pierre-fabre-demande-des-comptes-%C3%A0-faure-gnassingb%C3%A9",
+      "titre": "Prévention et lutte contre les risques chimiques : L’ANIAC-Togo juge son bilan 2026 satisfaisant",
+      "resume": "Sur quinze activités inscrites à son Plan de travail et budget annuel, l’Autorité nationale pour l’interdiction des armes chimiques (ANIAC-Togo) en a réalisé treize, soit un taux global d’exécution de 86,66 %. C’est l’élément principal qui est ressorti du point de presse organisé, mardi 22 décembre 2026, à son siège à Lomé, par l’Autorité, en […]",
+      "lien": "https://togopresse.tg/prevention-et-lutte-contre-les-risques-chimiques-laniac-togo-juge-son-bilan-2026-satisfaisant/",
       "categorie": "Port de Lomé"
     },
     {
-      "titre": "Togo-UE : Le Président Faure Gnassingbé et l’Ambassadeur Alessio Cappellani font le point sur la coopération",
-      "resume": "Le partenariat entre le Togo et l’Union européenne (UE) a été au centre d’un entretien, le 22 décembre 2026, entre le Président du Conseil, Faure Essozimna Gnassingbé, et l’ambassadeur de l’Union européenne au Togo, Alessio Cappellani. Les échanges ont permis de passer en revue l’état de la coopération bilatérale pour mieux répondre aux besoins des […]",
-      "lien": "https://togopresse.tg/togo-ue-le-president-faure-gnassingbe-et-lambassadeur-alessio-cappellani-font-le-point-sur-la-cooperation/",
-      "categorie": "domestic"
+      "titre": "Burkina Faso : le corridor togolais dans le plan de 130 millions d’euros pour le carburant",
+      "resume": "L’ITFC approuve 130 millions d’euros pour les importations de carburant du Burkina Faso. Le Togo et la Côte d’Ivoire figurent parmi les corridors commerciaux envisagés. L’article Burkina Faso : le corridor togolais dans le plan de 130 millions d’euros pour le carburant est apparu en premier sur 24 Heure Info.",
+      "lien": "https://24heureinfo.com/afrique/burkina-faso-corridor-togolais-financement-carburant-130-millions-euros/",
+      "categorie": "Port de Lomé"
     },
     {
-      "titre": "Togo-France : les relations bilatérales et la paix en Afrique au cœur d’une audience",
-      "resume": "Lomé, 22 déc. (ATOP)- Le Président du Conseil, Faure Essozimna Gnassingbé, s’est entretenu le mardi 22 décembre avec l’ambassadeur de France au Togo, Laurent Polonceaux.",
-      "lien": "https://atop.tg/togo-france-les-relations-bilaterales-et-la-paix-en-afrique-au-coeur-dune-audience/",
+      "titre": "Port autonome de Lomé : 5 questions pour comprendre l’accord avec les syndicats",
+      "resume": "Signé le 23 décembre 2026, l’accord entre le Port autonome de Lomé et les syndicats prévoit un moratoire d’un an et un comité de suivi mensuel. Cinq questions pour comprendre ses enjeux. L’article Port autonome de Lomé : 5 questions pour comprendre l’accord avec les syndicats est apparu en premier sur 24 Heure Info.",
+      "lien": "https://24heureinfo.com/economie/port-lome-accord-syndicats-cinq-questions/",
+      "categorie": "Port de Lomé"
+    },
+    {
+      "titre": "Port de Lomé : Edem Tengue signe un accord avec les syndicats",
+      "resume": "Edem Kokou Tengue et les syndicats du Port autonome de Lomé ont signé un protocole d’accord. La direction sollicite un an pour examiner les revendications et annonce un suivi mensuel. L’article Port de Lomé : Edem Tengue signe un accord avec les syndicats est apparu en premier sur 24 Heure Info.",
+      "lien": "https://24heureinfo.com/economie/port-lome-accord-dialogue-revendications-travailleurs-2026/",
+      "categorie": "Port de Lomé"
+    },
+    {
+      "titre": "Port de Lomé : direction et syndicats s’accordent pour apaiser les tensions",
+      "resume": "Edem Kokou Tengue et les syndicats du Port autonome de Lomé ont signé un protocole d’accord. La direction sollicite un an pour examiner les revendications et annonce un suivi mensuel. L’article Port de Lomé : direction et syndicats s’accordent pour apaiser les tensions est apparu en premier sur 24 Heure Info.",
+      "lien": "https://24heureinfo.com/economie/port-de-lome-direction-et-syndicats-saccordent-pour-apaiser-les-tensions/",
+      "categorie": "Port de Lomé"
+    },
+    {
+      "titre": "UEMOA : la BCEAO prévoit 5,8 % de croissance en 2027",
+      "resume": "La BCEAO prévoit une croissance de 5,8 % dans l’UEMOA en 2027. Inflation, déficit budgétaire et risques extérieurs figurent parmi les points de vigilance. L’article UEMOA : la BCEAO prévoit 5,8 % de croissance en 2027 est apparu en premier sur 24 Heure Info.",
+      "lien": "https://24heureinfo.com/flash-info/uemoa-bceao-prevoit-croissance-5-8-pourcent-2027/",
+      "categorie": "world"
+    },
+    {
+      "titre": "Kloto : le CEAA de Kpalimé célèbre 60 ans de formation aux métiers d’art et d’artisanat",
+      "resume": "Kpalimé, 23 déc. (ATOP) – Le Collège d’enseignement artistique et artisanal (CEAA) de Kpalimé a célébré, le mercredi 23 décembre, ses 60 ans d’existence, à travers une cérémonie marquée par la remise d’attestations de fin de formation à 102 apprenants, au terme de trois années d’apprentissage. Cette célébration a été l’occasion de valoriser le parcours de l’établissement et de réfléchir à de nouvelles perspectives pour renforcer son rayonnement.",
+      "lien": "https://atop.tg/kloto-le-ceaa-de-kpalime-celebre-60-ans-de-formation-aux-metiers-dart-et-dartisanat/",
       "categorie": "top"
     },
     {
-      "titre": "Beauté africaine : Lomé accueille le premier Salon international des arts cosmétiques en avril 2027",
-      "resume": "Lomé, 22 déc. (ATOP) – La capitale togolaise abritera, du 14 au 18 avril 2027, la première édition du Salon international des arts cosmétiques (SIACOS), sur le terrain du lycée d’Agoè. L’annonce a été faite le mardi 22 décembre par la promotrice, Mme Amouzou Christiane lors d’une réunion avec les partenaires. Ce rendez-vous entend contribuer […]",
-      "lien": "https://atop.tg/beaute-africaine-lome-accueille-le-premier-salon-international-des-arts-cosmetiques-en-avril-2027/",
+      "titre": "Tchaoudjo/Microfinance : La CMECF-Sokodé adopte sa transformation en SCOOP-CA",
+      "resume": "Sokodé, 23 déc. (ATOP) – La Caisse mutuelle d’épargne et de crédit pour les femmes (CMECF)-Sokodé a opéré sa mutation en Société coopérative avec conseil d’administration (SCOOP-CA). C’était lors de son assemblée générale extraordinaire et constitutive tenue le mardi 22 décembre à Sokodé.",
+      "lien": "https://atop.tg/tchaoudjo-microfinance-la-cmecf-sokode-adopte-sa-transformation-en-scoop-ca/",
+      "categorie": "domestic"
+    },
+    {
+      "titre": "Industries culturelles et créatives au Togo : Le gouvernement mise sur le dialogue avec les acteurs et les réformes en 2027",
+      "resume": "Le ministre du Tourisme, de la Culture et des Arts, Isaac Tchiakpe, a rencontré, mardi 22 décembre 2026, à l’hôtel Sarakawa, des artistes et promoteurs culturels, lors d’un dîner d’échanges consacré aux enjeux des industries culturelles et créatives au Togo. La rencontre a permis de dresser le bilan des actions menées, en 2026, de recueillir […]",
+      "lien": "https://togopresse.tg/industries-culturelles-et-creatives-au-togo-le-gouvernement-mise-sur-le-dialogue-avec-les-acteurs-et-les-reformes-en-2027/",
+      "categorie": "domestic"
+    },
+    {
+      "titre": "Coopération sino-togolaise en 2026 : Un bilan faste qui propulse Beijing et Lomé vers le 55e anniversaire",
+      "resume": "L’ambassade de Chine a tenu un point de presse de nouvel an, le mardi 22 décembre 2026, dans ses locaux à Lomé. Face aux professionnels des médias, l’ambassadeur, Mme Wang Min, a dressé le bilan des principales activités ayant jalonné l’année 2026 entre les deux pays. Elle a également esquissé les perspectives de 2027, année […]",
+      "lien": "https://togopresse.tg/cooperation-sino-togolaise-en-2026-un-bilan-faste-qui-propulse-beijing-et-lome-vers-le-55e-anniversaire/",
+      "categorie": "domestic"
+    },
+    {
+      "titre": "Affaire Éric Ebèlaki : sept prêtres interpellent Mgr Gaglo",
+      "resume": "Sept prêtres catholiques interpellent Mgr Isaac Gaglo sur les circonstances de l’affaire Éric Ebèlaki et la consigne de réserve adressée au clergé. L’article Affaire Éric Ebèlaki : sept prêtres interpellent Mgr Gaglo est apparu en premier sur 24 Heure Info.",
+      "lien": "https://24heureinfo.com/societe/affaire-eric-ebelaki-sept-pretres-interpellent-mgr-gaglo/",
       "categorie": "lifestyle"
     },
     {
-      "titre": "Togo-France : Les relations bilatérales et la paix en Afrique au cœur d’une audience",
-      "resume": "Le Président du Conseil, Faure Essozimna Gnassingbé, s’est entretenu le mardi 22 décembre 2026 avec l’ambassadeur de France au Togo, Laurent Polonceaux. Les échanges ont porté sur le partenariat bilatéral ainsi que sur des questions relatives à la coopération régionale, à la paix et à la stabilité en Afrique. « J’ai eu l’honneur d’être reçu […]",
-      "lien": "https://togopresse.tg/togo-france-les-relations-bilaterales-et-la-paix-en-afrique-au-coeur-dune-audience/",
-      "categorie": "domestic"
+      "titre": "Solidarité. « Nous avons vu les enfants s’émerveiller devant des dictionnaires »",
+      "resume": "Guy Sizarols et Martin Panou qui coprésident l’association Mi Lé Novissi « Améliorer les conditions de vie d’enfants au Togo »",
+      "lien": "https://www.dna.fr/culture-loisirs/2026/12/23/nous-avons-vu-les-enfants-s-emerveiller-devant-des-dictionnaires",
+      "categorie": "entertainment"
     },
     {
-      "titre": "Bas-mono : Du matériel informatique offert aux institutions administratives locales",
-      "resume": "Afagnan, 22 déc. (ATOP) – La préfecture, les mairies des communes et la chambre préfectorale des métiers de Bas-Mono ont bénéficié d’un lot de matériel informatique le lundi 21 décembre à Afagnan.",
-      "lien": "https://atop.tg/bas-mono-du-materiel-informatique-offert-aux-institutions-administratives-locales/",
-      "categorie": "domestic"
-    },
-    {
-      "titre": "Loi de finances 2027 : Le budget s’équilibre en ressources et en charges à 2 684,1 milliards de FCFA",
-      "resume": "L’Assemblée nationale a adopté, définitivement le 22 décembre 2026, à Lomé, à une large majorité, la loi de finances rectificative 2026, la loi de finances 2027 et la loi portant création de la Caisse des dépôts et consignations. Les députés ont également adopté, en première lecture, le projet de loi autorisant la ratification de la […]",
-      "lien": "https://togopresse.tg/loi-de-finances-2027-le-budget-sequilibre-en-ressources-et-en-charges-a-2-6841-milliards-de-fcfa/",
-      "categorie": "domestic"
-    },
-    {
-      "titre": "La Loubière. Aid’Afrique Aveyron poursuit sa mission",
-      "resume": "L’association Aid’Afrique Aveyron, créée en 2019 par Valérie et Marc Loubière, poursuit sa mission humanitaire avec la création d’un nouveau forage pour assurer prochainement l’approvisionnement en eau potable à une...",
-      "lien": "https://www.centrepresseaveyron.fr/2026/12/22/aidafrique-aveyron-poursuit-sa-mission-13716108.php",
+      "titre": "Melbet : ce qu’il faut vérifier avant de créer son compte",
+      "resume": "Melbet : ce qu’il faut vérifier avant de créer son compte Avant de s’inscrire sur une plateforme de paris en ligne, la prudence n’est jamais un luxe. Melbet fait partie des opérateurs connus du grand public francophone, mais cela ne dispense pas d’une préparation sérieuse. Entre la vérification du cadre légal local, la compréhension des […] The post Melbet : ce qu’il faut vérifier avant de créer son compte appeared first on Daily Jammu Jottings.",
+      "lien": "https://dailyjammujottings.com/2026/12/23/melbet-ce-qu-il-faut-verifier-avant-de-creer-son-compte/",
       "categorie": "top"
     },
     {
-      "titre": "Réconciliation nationale et cohésion sociale : Le HCRRUN à l’heure du bilan de ses activités en 2026",
-      "resume": "Le Haut-Commissariat à la Réconciliation et au Renforcement de l’Unité Nationale (HCRRUN) a organisé, le 22 décembre 2026, à l’hôtel Concorde à Lomé, sa traditionnelle conférence-bilan des différentes activités déroulées au cours de l’année 2026. Couplée à la dissémination de son rapport 2019-2021, cette conférence a permis aux premiers responsables de l’institution de rendre compte […]",
-      "lien": "https://togopresse.tg/reconciliation-nationale-et-cohesion-sociale-le-hcrrun-a-lheure-du-bilan-de-ses-activites-en-2026/",
-      "categorie": "domestic"
-    },
-    {
-      "titre": "Célébration des fêtes de fin d’année : « Noël solidaire 2026 » lancé à Sotouboua pour donner la joie aux enfants démunis",
-      "resume": "Sotouboua, 22 déc. (ATOP) – La ministre des Solidarités, du Genre, de la Famille et de la Protection de l’Enfance, Mme Sankaredja-Sinandja Moni a, officiellement, lancé l’opération « Noël Solidaire 2026 », le lundi 21 décembre à Adjengré, dans la commune Sotouboua 2.",
-      "lien": "https://atop.tg/celebration-des-fetes-de-fin-dannee-noel-solidaire-2026-lance-a-sotouboua-pour-donner-la-joie-aux-enfants-demunis/",
-      "categorie": "lifestyle"
-    },
-    {
-      "titre": "Blitta/ Microfinance : La CMECF-Blitta opère sa mutation en SCOOP-CA",
-      "resume": "Blitta-Gare, 22 déc. (ATOP) – La Caisse mutuelle d’épargne et de crédit pour les femmes (CMECF) - Blitta a tenu son assemblée générale extraordinaire, le lundi 21 décembre à Blitta-Gare, pour adopter la transformation de l’institution en Société coopérative avec conseil d’administration (SCOOP-CA).",
-      "lien": "https://atop.tg/blitta-microfinance-la-cmecf-blitta-opere-sa-mutation-en-scoop-ca/",
-      "categorie": "lifestyle"
+      "titre": "Togo: Wang Min dresse le bilan d'une année 2026 marquée par des avancées majeures",
+      "resume": "[TÃ©lÃ©gramme228] À l'occasion d'une rencontre avec la presse, le 22 décembre 2026 à Lomé, l'ambassadrice de Chine au Togo, Wang Min, a présenté le bilan des relations entre les deux pays.",
+      "lien": "https://fr.allafrica.com/stories/202612230619.html",
+      "categorie": "top"
     }
   ]
 }
