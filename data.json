@@ -1,89 +1,65 @@
 {
-  "date": "25/12/2026 12:56:28",
+  "date": "26/12/2026 12:17:00",
   "articles": [
     {
-      "titre": "Edem Kokou Tengue : une année 2026 au cœur de la gouvernance portuaire",
-      "resume": "De son retour au gouvernement à sa nomination à la tête du Port autonome de Lomé, Edem Kokou Tengue a connu une année 2026 marquée par un changement de responsabilités et la conduite de dossiers portuaires. L’article Edem Kokou Tengue : une année 2026 au cœur de la gouvernance portuaire est apparu en premier sur 24 Heure Info.",
-      "lien": "https://24heureinfo.com/economie/edem-kokou-tengue-portrait-2026-port-autonome-lome/",
-      "categorie": "Port de Lomé"
+      "titre": "Algérie : quel avenir pour Ramy Bensebaïni ?",
+      "resume": "En fin de contrat avec le Borussia Dortmund en juin, Ramy Bensebaïni est à un tournant de sa carrière. Le capitaine de l'Algérie serait courtisé même si la possibilité de la voir rester en Allemagne n'est pas à exclure.",
+      "lien": "https://www.onzemondial.com/can/algerie-quel-avenir-pour-ramy-bensebaini-1017396",
+      "categorie": "sports"
     },
     {
-      "titre": "Prévention et lutte contre les risques chimiques : L’ANIAC-Togo juge son bilan 2026 satisfaisant",
-      "resume": "Sur quinze activités inscrites à son Plan de travail et budget annuel, l’Autorité nationale pour l’interdiction des armes chimiques (ANIAC-Togo) en a réalisé treize, soit un taux global d’exécution de 86,66 %. C’est l’élément principal qui est ressorti du point de presse organisé, mardi 22 décembre 2026, à son siège à Lomé, par l’Autorité, en […]",
-      "lien": "https://togopresse.tg/prevention-et-lutte-contre-les-risques-chimiques-laniac-togo-juge-son-bilan-2026-satisfaisant/",
-      "categorie": "Port de Lomé"
+      "titre": "Togo: Le pays se fait une place sur l'échiquier francophone",
+      "resume": "[Togonews] Le Togo accueille pour la première fois les Rencontres internationales des échecs francophones (RIDEF). Cette douzième édition réunit une centaine de participants à l'Hôtel École Lébénè de Lomé jusqu'au 28 décembre.",
+      "lien": "https://fr.allafrica.com/stories/202612250149.html",
+      "categorie": "top"
     },
     {
-      "titre": "Burkina Faso : le corridor togolais dans le plan de 130 millions d’euros pour le carburant",
-      "resume": "L’ITFC approuve 130 millions d’euros pour les importations de carburant du Burkina Faso. Le Togo et la Côte d’Ivoire figurent parmi les corridors commerciaux envisagés. L’article Burkina Faso : le corridor togolais dans le plan de 130 millions d’euros pour le carburant est apparu en premier sur 24 Heure Info.",
-      "lien": "https://24heureinfo.com/afrique/burkina-faso-corridor-togolais-financement-carburant-130-millions-euros/",
-      "categorie": "Port de Lomé"
+      "titre": "Un ex-coach de Ligue 1 sur le banc de l’Algérie? Leonardo Jardim serait proche d’un accord avec les Fennecs",
+      "resume": "Selon plusieurs médias algériens, l’ancien entraîneur de l’AS Monaco Leonardo Jardim serait sur le point de devenir le nouveau sélectionneur des Fennecs.",
+      "lien": "https://rmcsport.bfmtv.com/football/equipe-algerie/un-ex-coach-de-ligue-1-sur-le-banc-de-l-algerie-leonardo-jardim-serait-proche-d-un-accord-avec-les-fennecs_AN-202612250286.html",
+      "categorie": "sports"
     },
     {
-      "titre": "Port autonome de Lomé : 5 questions pour comprendre l’accord avec les syndicats",
-      "resume": "Signé le 23 décembre 2026, l’accord entre le Port autonome de Lomé et les syndicats prévoit un moratoire d’un an et un comité de suivi mensuel. Cinq questions pour comprendre ses enjeux. L’article Port autonome de Lomé : 5 questions pour comprendre l’accord avec les syndicats est apparu en premier sur 24 Heure Info.",
-      "lien": "https://24heureinfo.com/economie/port-lome-accord-syndicats-cinq-questions/",
-      "categorie": "Port de Lomé"
-    },
-    {
-      "titre": "Jimmy Adjovi-Boko : « Le continent africain a un potentiel extraordinaire »",
-      "resume": "Ancien capitaine du Bénin et cofondateur de Diambars, Jimmy Adjovi-Boko revient sur la formation des jeunes et la création d’emplois dans le sport africain. Fort de treize années d’expérience dans le football professionnel en France, ancien capitaine de l’équipe nationale du Bénin, Jimmy Adjovi-Boko a su donner une nouvelle orientation à sa carrière après les […]",
-      "lien": "https://afrikipresse.com/article/jimmy-adjovi-boko-le-continent-africain-a-un-potentiel-extraordinaire",
-      "categorie": "entertainment"
-    },
-    {
-      "titre": "Noël à Assinie-Mafia : Dominique Ouattara prie avec les siens et ouvre 100 millions FCFA de crédits aux femmes",
-      "resume": "Le 24 décembre 2026 à Assinie-Mafia, la Première Dame Dominique Ouattara a assisté à la messe anticipée de Noël. Elle a également offert 51 millions de FCFA en dons et ouvert une rallonge de 100 millions de FCFA du FAFCI pour financer les activités des femmes.",
-      "lien": "https://afrikipresse.com/article/noel-a-assinie-mafia-dominique-ouattara-prie-avec-les-siens-et-ouvre-100-millions-fcfa-de-credits-aux-femmes",
-      "categorie": "politics"
-    },
-    {
-      "titre": "Noël 2026 à Daloa : la gendarmerie offre des cadeaux aux enfants de ses personnels",
-      "resume": "Le 23 décembre 2026 à Daloa, la gendarmerie a offert 200 cadeaux aux enfants de ses personnels, dont des orphelins, pour son deuxième arbre de Noël. Voulue par le général Alexandre Apalo Touré, cette initiative de solidarité reprend après la pause électorale de 2025.",
-      "lien": "https://afrikipresse.com/article/noel-2026-a-daloa-la-gendarmerie-offre-des-cadeaux-aux-enfants-de-ses-personnels",
+      "titre": "Religion/Noël : Les fidèles de l’EEPT Kové appelés à proclamer le Sauveur du monde",
+      "resume": "Agoè-Nyivé, 25 déc. (ATOP) – Trente-neuf jeunes fidèles ont reçu la confirmation, des enfants ont été baptisés et trois nouveaux membres issus d'autres confessions chrétiennes ont été accueillis au sein de la paroisse de l’Eglise évangélique presbytérienne du Togo (EEPT), paroisse de Kové, dans la commune Agoè-Nyivé 2, lors du culte de Noël célébré le jeudi 25 décembre.",
+      "lien": "https://atop.tg/religion-noel-les-fideles-de-leept-kove-appeles-a-proclamer-le-sauveur-du-monde/",
       "categorie": "lifestyle"
     },
     {
-      "titre": "La gouvernance et la performance académique débattues à la 44e session ordinaire du Conseil d’administration de l’EAMAU",
-      "resume": "Lomé, 24 déc. (ATOP) – Les travaux de la 44e session ordinaire du Conseil d’administration de l’École africaine des métiers de l’architecture et de l’urbanisme (EAMAU) ont pris fin le mercredi 23 décembre à Lomé, avec l’adoption de neuf décisions, six résolutions et quatre motions. Cette session a réuni les ministres des Etats membres de l’institution.",
-      "lien": "https://atop.tg/la-gouvernance-et-la-performance-academique-debattues-a-la-44e-session-ordinaire-du-conseil-dadministration-de-leamau/",
+      "titre": "Tchaoudjo/Education pour tous : L’AECT célèbre ses 13 années d’engagement communautaire",
+      "resume": "Sokodé, 25 déc. (ATOP) – L’association Action éducation centre Togo (AECT) a organisé une assemblée générale pour marquer ses treize années d’engagement communautaire et d’actions positives le jeudi 24 décembre à Sokodé.",
+      "lien": "https://atop.tg/tchaoudjo-education-pour-tous-laect-celebre-ses-13-annees-dengagement-communautaire/",
+      "categorie": "domestic"
+    },
+    {
+      "titre": "Savanes/Paix et sécurité : L’UMT section Tône et Cinkassé ont organisé des prières collectives",
+      "resume": "Dapaong, 25 déc. (ATOP) – L’Union musulmane du Togo (UMT) section Tône et Cinkassé ont organisé, le jeudi 24 décembre, des séances de prières collectives et d’invocations à Dapaong et à Cinkassé, en faveur de la paix, de la stabilité et de la sécurité dans la région des Savanes et sur l’ensemble du territoire national.",
+      "lien": "https://atop.tg/savanes-paix-et-securite-lumt-section-tone-et-cinkasse-ont-organise-des-prieres-collectives/",
+      "categorie": "domestic"
+    },
+    {
+      "titre": "Le père Noël est parti des Sables-d’Olonne avec une hotte chargée de jouets pour les enfants défavorisés d’Afrique",
+      "resume": "L’association sablaise Jouets sans frontières se réjouit d’avoir pu mener à bien une belle campagne d’envoi de jouets dans plusieurs pays d’Afrique en cette fin d’année.",
+      "lien": "https://actu.fr/pays-de-la-loire/les-sables-d-olonne_85194/le-pere-noel-est-parti-des-sables-dolonne-avec-une-hotte-chargee-de-jouets-pour-les-enfants-defavorises-dafrique_65221487.html",
       "categorie": "top"
     },
     {
-      "titre": "Togo: Des déchets agricoles transformés en compost et en charbon écologique",
-      "resume": "[Togonews] Dans la préfecture de l'Avé, les tiges de maïs et les résidus de palmier à huile ne seront bientôt plus jetés. L'Institut mondial de la croissance verte (GGGI) a accordé jeudi 10,6 millions de Fcfa à cinq coopératives pour les transformer en compost et en charbon écologique.",
-      "lien": "https://fr.allafrica.com/stories/202612240554.html",
-      "categorie": "top"
+      "titre": "La 1ère édition du « Carrefour commercial et culturel de Blitta » ouverte",
+      "resume": "Blitta-Gare, 25 déc. (ATOP) – La 1ère édition de la foire dénommée « Carrefour commercial et culturel de Blitta » (3CB) a été officiellement ouverte, le jeudi 24 décembre sur le site de la Foire internationale de Blitta (FIB).",
+      "lien": "https://atop.tg/la-1ere-edition-du-carrefour-commercial-et-culturel-de-blitta-ouverte/",
+      "categorie": "domestic"
     },
     {
-      "titre": "Accident de la route : Amadou KONÉ frappe fort trois compagnies de transport",
-      "resume": "Suite à trois accidents ayant fait 20 morts et 55 blessés entre le 19 et le 22 décembre 2026, le ministre des Transports Amadou Koné a suspendu CA TRANS et UTT et immobilisé leurs flottes. Abidjan saisit également le Togo pour interdire d’activité un transporteur impliqué.",
-      "lien": "https://afrikipresse.com/article/accident-de-la-route-amadou-kone-frappe-fort-trois-compagnies-de-transport",
-      "categorie": "crime"
-    },
-    {
-      "titre": "Foire du cadeau de Lomé: le paradis des enfants, l’enfer des adultes",
-      "resume": "Au Togo, offrir des cadeaux reste, dans certains milieux, une pratique essentiellement associée aux anniversaires et aux périodes de fêtes. À Lomé, la Foire aux cadeaux, du 18 au 20 décembre, entend faire évoluer ces habitudes. Au-delà de sa vocation commerciale, cette initiative ambitionne de démocratiser le plaisir d’offrir, quelles que soient les occasions et les capacités financières.",
-      "lien": "https://fr.le360.ma/monde/foire-du-cadeau-de-lome-le-paradis-des-enfants-lenfer-des-adultes_7MENNN6NYJEQ3NN3XTSQITROIY/",
-      "categorie": "top"
-    },
-    {
-      "titre": "Mali : 22 milliards de FCFA sur le marché des titres publics de l’UEMOA",
-      "resume": "Le Trésor public malien a mobilisé 22 milliards de francs CFA sur le marché des titres publics de l’Union monétaire ouest-africaine (UMOA), à l’issue d’une adjudication organisée mercredi 23 décembre, dépassant de 10 % son objectif initial. Selon les résultats publiés par UMOA-Titres, les soumissions ont atteint 33,02 milliards de FCFA pour un montant recherché […] The post Mali : 22 milliards de FCFA sur le marché des titres publics de l’UEMOA first appeared on AbidjanTV.net.",
-      "lien": "https://abidjantv.net/afrique-3/mali-22-milliards-de-fcfa-sur-le-marche-des-titres-publics-de-luemoa/",
-      "categorie": "business"
-    },
-    {
-      "titre": "CCI-Togo : la fête de Noël célébrée dans le Grand-Lomé",
-      "resume": "Lomé, 24 déc. (ATOP) - La Chambre de commerce et d'industrie du Togo (CCI-Togo) a offert, le mercredi 23 décembre à la Place Anani Santos de Lomé, un moment de joie, de partage et de solidarité aux enfants des quartiers du Grand-Lomé, en cette période de fêtes de fin d'année.",
-      "lien": "https://atop.tg/cci-togo-la-fete-de-noel-celebree-dans-le-grand-lome/",
-      "categorie": "lifestyle"
-    },
-    {
-      "titre": "Ceyzériat. En 2027, les salles communales accueilleront plus de cent manifestations et quelques nouveautés",
-      "resume": "Le calendrier des fêtes a été dévoilé. En 2027, les installations municipales accueilleront 111 manifestations.",
-      "lien": "https://www.leprogres.fr/culture-loisirs/2026/12/24/en-2027-les-salles-communales-accueilleront-plus-de-cent-manifestations-et-quelques-nouveautes",
+      "titre": "Instrument’Or Music Live : Oulaï Jonathan sacré premier Grand vainqueur",
+      "resume": "Le 23 décembre 2026, le saxophoniste Oulaï Jonathan a remporté la première édition du concours Instrument’Or Music Live. À l’issue de deux épreuves scéniques mêlant votes du public et du jury, le lauréat empoche une dotation totale de 5 millions FCFA pour son excellence instrumentale.",
+      "lien": "https://afrikipresse.com/article/instrumentor-music-live-oulai-jonathan-sacre-premier-grand-vainqueur",
       "categorie": "entertainment"
+    },
+    {
+      "titre": "Taïba Niassène : berceau de la Fayda, point d’impulsion d’un message universel",
+      "resume": "Taïba Niassène : berceau de la Fayda, point d’impulsion d’un message universel Par Mohamed Tidiane Ndiaye Taiba Niassène, 25 déc (APS) – Il y a 126 ans naissait Cheikh Ibrahima Niass (1900–1975), à l’ombre d’un baobab surplombant la case en banco et en paille de sa mère, Sokhna Astou Diankha, au sein de la grande concession familiale de son vénéré père, El Hadji Abdoulaye Niass. En ce […] The post Taïba Niassène : berceau de la Fayda, point d’impulsion d’un message universel first appeared on APS.",
+      "lien": "https://aps.sn/taiba-niassene-berceau-de-la-fayda-et-rayonnement-dun-message-universel/",
+      "categorie": "world"
     }
   ]
 }
